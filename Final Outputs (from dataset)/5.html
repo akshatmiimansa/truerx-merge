@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <style>
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background-color: #f4f4f9; padding: 20px; }
+        .notepad { background-color: #fff; padding: 40px; border: 1px solid #ddd; max-width: 600px; margin: 0 auto; box-shadow: 2px 2px 15px rgba(0,0,0,0.05); position: relative; }
+        .handwriting { font-family: 'Comic Sans MS', 'Chalkboard SE', sans-serif; font-size: 1.1em; color: #2c3e50; }
+        .conf-high { color: #008000; } /* >= 85% */
+        .conf-med { color: #d4a017; } /* 70-84% */
+        .conf-low { color: #cc0000; } /* < 70% */
+        .row { display: flex; margin-bottom: 10px; }
+        .sidebar { width: 100px; border-right: 1px solid #eee; padding-right: 10px; margin-right: 20px; font-size: 0.9em; color: #555; }
+        .main-content { flex-grow: 1; }
+        .med-block { margin-bottom: 15px; }
+        .instruction { font-size: 0.9em; margin-left: 20px; }
+        .signature { text-align: right; margin-top: 30px; }
+        .meta { margin-top: 30px; border-top: 1px solid #eee; padding-top: 10px; font-size: 0.7em; color: #aaa; }
+    </style>
+</head>
+<body>
+
+<div class="notepad">
+
+    <div class="row">
+        <div class="sidebar">
+            <div class="conf-high">7/19</div>
+            <div class="conf-high">- 14.9 kg</div>
+            <div class="conf-high">- 98 cm</div>
+            <div class="conf-high">98</div>
+            <div class="conf-high">102</div>
+        </div>
+
+        <div class="main-content handwriting">
+            
+            <div class="med-block" style="opacity: 0.7;">
+                <div class="conf-high">- syp Ephedrex 3.5 ml</div>
+                <div class="conf-med instruction">twice (0-0)</div>
+                <div style="text-align: right;"><span class="conf-med">{{SIGNATURE}}</span></div>
+            </div>
+
+            <div class="conf-high" style="font-size: 1.5em; margin: 10px 0;">&#8478;</div> <div class="med-block">
+                <div class="conf-high">- syp crocin DS - 4 ml</div>
+                <div class="conf-low instruction">SOS (4 hrly)</div>
+            </div>
+
+            <div class="med-block">
+                <div class="conf-high">syp Meftal - P 4 ml</div>
+                <div class="conf-low instruction">SOS (6 hrly)</div>
+            </div>
+
+            <div class="med-block">
+                <div class="conf-high">- Temp chart</div>
+            </div>
+
+            <div class="med-block">
+                <div class="conf-high">- syp Ephedrex 4 ml</div>
+                <div class="conf-high instruction">twice (0-0)</div>
+            </div>
+
+            <div class="signature">
+                <span class="conf-med">{{SIGNATURE}}</span>
+            </div>
+
+        </div>
+    </div>
+
+    <div class="meta">
+        Forensic OCR Extraction | Source: 5.jpg | Confidence: Mixed (Handwriting)
+    </div>
+
+</div>
+
+</body>
+</html>

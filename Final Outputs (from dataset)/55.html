@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <style>
+        body { font-family: 'Courier New', monospace; background-color: #f4f4f4; padding: 20px; }
+        .document-container { background-color: white; padding: 40px; box-shadow: 0 0 10px rgba(0,0,0,0.1); max-width: 800px; margin: auto; }
+        .line { margin-bottom: 15px; display: flex; flex-wrap: wrap; align-items: baseline; }
+        .confidence-high { color: #008000; } /* >= 85% */
+        .confidence-med { color: #D4AC0D; } /* 70-84% */
+        .confidence-low { color: #D32F2F; } /* < 70% */
+        .annotation { font-size: 0.8em; color: #888; font-style: italic; margin-left: 10px; }
+        .bracket-group { border-left: 3px solid #333; padding-left: 15px; margin-left: 10px; }
+        hr { border: 0; border-top: 1px solid #ccc; margin: 20px 0; }
+    </style>
+</head>
+<body>
+
+<div class="document-container">
+
+    <div class="line" style="justify-content: space-between;">
+        <span></span>
+        <span class="confidence-high">Eosinophil 12%</span> <span class="confidence-med">in DLC</span>
+        <span class="confidence-high">CARE OUTPATIENT</span>
+    </div>
+
+    <div class="line">
+        <span class="confidence-high">Name of Consultant _____________________ Date ____________</span>
+    </div>
+
+    <div class="line">
+        <span class="confidence-high">15/3</span> <span class="confidence-med">Dr KNR</span>
+    </div>
+
+    <div class="bracket-group">
+        <div class="line">
+            <span class="confidence-med">dilated left heart</span>
+        </div>
+        <div class="line">
+            <span class="confidence-low">cor pul PA</span> <span class="annotation">[Ambiguous: possibly 'mild PA' or 'c mild PA']</span>
+        </div>
+        <div class="line">
+            <span class="confidence-high">Need further</span> <span class="confidence-med">evaluation</span>
+        </div>
+        <div class="line">
+            <span class="confidence-med">May plan</span> <span class="confidence-high">CT Angio</span>
+        </div>
+    </div>
+
+    <hr>
+
+    <div class="line">
+        <span class="confidence-high">- To treat LRTI</span> <span class="confidence-med">at present</span>
+    </div>
+
+    <div class="line">
+        <span class="confidence-high">- Continue</span> <span class="confidence-med">nebulization</span>
+    </div>
+
+    <div class="line">
+        <span class="confidence-high">- Syp Augmentin</span> <span class="confidence-med">Duo</span> 
+        <span class="confidence-high" style="margin-left: 20px;">6 ml BD</span>
+    </div>
+    <div class="line" style="margin-left: 200px;">
+        <span class="confidence-high">* 7 days</span>
+    </div>
+
+    <div class="line">
+        <span class="confidence-high">Syp Ambrodil-S</span> 
+        <span class="confidence-high" style="margin-left: 30px;">4 ml</span> <span class="confidence-high">BD</span>
+    </div>
+
+    <div class="line">
+        <span class="confidence-high">Review after 2 weeks,</span> <span class="confidence-med">once</span> <span class="confidence-low">chest</span> <span class="confidence-med">settles</span>
+    </div>
+
+    <div class="line">
+        <span class="confidence-high">- NASOCLEAR NASAL drops QID</span>
+    </div>
+
+    <hr>
+
+    <div class="line" style="justify-content: space-between;">
+         <span class="confidence-high">{{SIGNATURE}}</span>
+    </div>
+    <div class="line">
+        <span class="confidence-med">Tab LCZ</span> <span class="confidence-low">(Levocetirizine)</span> <span class="confidence-med">(5 mg)</span> <span class="confidence-high">1/2 tab</span>
+    </div>
+
+</div>
+
+</body>
+</html>

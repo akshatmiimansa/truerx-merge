@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<style>
+  body { font-family: 'Courier New', monospace; padding: 20px; background-color: #f8f9fa; color: #333; }
+  .doc-container { background: white; padding: 40px; border: 1px solid #ddd; max-width: 800px; margin: auto; position: relative; }
+  .header { display: flex; justify-content: space-between; margin-bottom: 30px; border-bottom: 2px solid #eee; padding-bottom: 10px; }
+  .content { display: flex; }
+  .col-left { width: 40%; border-right: 1px dashed #ccc; padding-right: 15px; }
+  .col-right { width: 55%; padding-left: 20px; }
+  .row { min-height: 25px; margin-bottom: 5px; }
+  
+  /* Confidence Classes */
+  .conf-high { color: #155724; } /* Green >= 85 */
+  .conf-med { color: #856404; }  /* Yellow 70-84 */
+  .conf-low { color: #721c24; }  /* Red < 70 */
+  
+  .underline { text-decoration: underline; }
+  .arrow { font-weight: bold; }
+  .handwritten { font-family: 'Segoe Print', 'Bradley Hand', cursive; font-style: italic; }
+  .meta { font-size: 0.8em; color: #666; margin-top: 30px; border-top: 1px solid #eee; padding-top: 10px; }
+</style>
+</head>
+<body>
+
+<div class="doc-container">
+
+  <div class="header handwritten">
+    <span class="conf-high">28/08/19</span>
+    <span class="conf-high">9849757174</span>
+  </div>
+
+  <div class="content">
+    
+    <div class="col-left handwritten">
+      <div class="row"><span class="conf-high">Hb - 9.8 g/dl</span></div>
+      <div class="row"><span class="conf-high">TLC : <span class="underline">23000</span></span></div>
+      <div class="row"><span class="conf-high">P 68 L 20</span></div>
+      <div class="row"><span class="conf-high">ESR - 25</span></div>
+      <div class="row"><span class="conf-high">PCV<span class="arrow">↓</span> MCV<span class="arrow">↓</span> MCH<span class="arrow">↓</span></span></div>
+      <div class="row"><span class="conf-high">MCHC <span class="arrow">↓</span></span></div>
+      <div class="row"><span class="conf-med">p/c : 3.31</span></div>
+      <div class="row"><span class="conf-med">Typhidot IgM-Neg</span></div>
+    </div>
+
+    <div class="col-right handwritten">
+      <div class="row"><span class="conf-high">Rx</span></div>
+      
+      <div class="row" style="margin-top: 10px;">
+        <span class="conf-high">-> Syr. Cefolac (5ml/100mg)</span>
+      </div>
+      <div class="row" style="padding-left: 20px;">
+        <span class="conf-high">3ml BD x <span class="underline">7 days</span></span>
+      </div>
+
+      <div class="row" style="margin-top: 20px;">
+        <span class="conf-med">-> Syr. RB Tone Kid (5ml/80mg)</span>
+      </div>
+      <div class="row" style="padding-left: 40px;">
+        <span class="conf-high">2.5ml OD</span>
+      </div>
+      <div class="row" style="padding-left: 60px;">
+        <span class="conf-med">x <span class="underline">2 month</span></span>
+      </div>
+
+      <div class="row" style="margin-top: 20px;">
+        <span class="conf-med">-> Syr. Wikoryl</span>
+      </div>
+      <div class="row" style="padding-left: 20px;">
+        <span class="conf-high">3ml _______ 3ml</span>
+      </div>
+      <div class="row" style="padding-left: 20px; display: flex; align-items: flex-end;">
+        <span class="conf-high">x <span class="underline">3 days</span></span>
+        <span class="conf-low" style="margin-left: 30px; font-size: 1.5em;">\ D <span class="underline">&nbsp;</span></span>
+      </div>
+
+    </div>
+  </div>
+
+  <div class="meta">
+    <strong>OCR Confidence Legend:</strong><br>
+    <span class="conf-high">Green</span>: High Confidence (≥85%)<br>
+    <span class="conf-med">Yellow</span>: Medium Confidence (70-84%)<br>
+    <span class="conf-low">Red</span>: Low Confidence (<70%) - Ambiguous Markings
+  </div>
+
+</div>
+
+</body>
+</html>

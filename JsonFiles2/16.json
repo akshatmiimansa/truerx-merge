@@ -1,0 +1,166 @@
+{
+  "image_metadata": {
+    "width": 1024,
+    "height": 718
+  },
+  "ocr_segments": [
+    {
+      "id": "header_left_1",
+      "text": "Allergies:",
+      "type": "printed",
+      "confidence": 0.99,
+      "region": "top_left"
+    },
+    {
+      "id": "header_left_2",
+      "text": "History and complaints:",
+      "type": "printed",
+      "confidence": 0.99,
+      "region": "top_left_2"
+    },
+    {
+      "id": "header_left_3",
+      "text": "Examination:",
+      "type": "printed",
+      "confidence": 0.99,
+      "region": "mid_left_1"
+    },
+    {
+      "id": "content_right_1",
+      "text": "Symptoms:\nConstipation",
+      "type": "printed",
+      "confidence": 0.99,
+      "region": "top_right_1"
+    },
+    {
+      "id": "content_right_2",
+      "text": "Findings:\nChest clear\nAbdomen- Fecolith Palpable",
+      "type": "printed",
+      "confidence": 0.98,
+      "region": "top_right_2"
+    },
+    {
+      "id": "content_right_3",
+      "text": "Notes:\nFollow up allergic cough\nbudecort mdi",
+      "type": "printed",
+      "confidence": 0.95,
+      "region": "mid_right_1",
+      "notes": "'allergic' appears slightly spaced as 'allergi c' or 'allergic'. 'budecort mdi' is in lowercase."
+    },
+    {
+      "id": "floating_label",
+      "text": "Drug orders:",
+      "type": "printed",
+      "confidence": 0.95,
+      "region": "mid_center",
+      "notes": "Text appears floating between Notes and Diagnosis sections."
+    },
+    {
+      "id": "header_left_4",
+      "text": "Provisional/Final Diagnosis:",
+      "type": "printed",
+      "confidence": 0.99,
+      "region": "mid_left_2"
+    },
+    {
+      "id": "content_right_4",
+      "text": "Diagnosis:\nConstipation\nAllergic Cough",
+      "type": "printed",
+      "confidence": 0.99,
+      "region": "mid_right_2"
+    },
+    {
+      "id": "meds_header",
+      "text": "Medicines:",
+      "type": "printed",
+      "confidence": 0.99,
+      "region": "mid_right_3"
+    },
+    {
+      "id": "meds_mark_1",
+      "text": "o/o",
+      "type": "handwritten",
+      "confidence": 0.60,
+      "region": "mid_right_3",
+      "notes": "Ambiguous handwritten mark, possibly percentage symbol or doodle to the left of Medicines."
+    },
+    {
+      "id": "meds_1_part1",
+      "text": "1. Laxopeg Sachet (17 GM) POLYETHYLENE\nGLYCOL : 1 - Twice a day X 1 Month",
+      "type": "printed",
+      "confidence": 0.99,
+      "region": "mid_right_4"
+    },
+    {
+      "id": "meds_1_strikethrough",
+      "text": "Mixed in 500 ml water or juice",
+      "type": "printed",
+      "confidence": 0.90,
+      "region": "mid_right_4",
+      "notes": "Text is crossed out with a horizontal line."
+    },
+    {
+      "id": "meds_1_correction",
+      "text": "mixed in\n200 ml water or juice",
+      "type": "printed",
+      "confidence": 0.99,
+      "region": "mid_right_4"
+    },
+    {
+      "id": "meds_2",
+      "text": "2. Inhaler Budecort Inhaler (100 mcg)\nBUDESONIDE(100 MCG): 2 puffs - Twice a day X\n1 Month\nWith spacer and babymask",
+      "type": "printed",
+      "confidence": 0.99,
+      "region": "mid_right_5"
+    },
+    {
+      "id": "meds_3",
+      "text": "{{CIRCLED}} 3. Tablet Montair (4 mg) MONTELUKAST(4 MG): 1\ntablet - Once a day X 1 Month",
+      "type": "printed",
+      "confidence": 0.98,
+      "region": "mid_right_6",
+      "notes": "Handwritten circle/bullet 'o' visible to the left of the number 3."
+    },
+    {
+      "id": "meds_4",
+      "text": "{{CIRCLED}} 4. Syrup Bevon MULTIVITAMINS: 5 ml - Once a\nday X 1 Month",
+      "type": "printed",
+      "confidence": 0.98,
+      "region": "mid_right_7",
+      "notes": "Handwritten circle/bullet 'o' visible to the left of the number 4."
+    },
+    {
+      "id": "header_left_5",
+      "text": "Nutritional Screening :",
+      "type": "printed",
+      "confidence": 0.99,
+      "region": "bottom_left_1"
+    },
+    {
+      "id": "investigations",
+      "text": "Advised Investigations: Xray Abdomen - supine {{UNDERLINE}}",
+      "type": "printed",
+      "confidence": 0.95,
+      "region": "bottom_right_1",
+      "notes": "Handwritten underline under 'Xray Abdomen - supine'."
+    },
+    {
+      "id": "header_left_6",
+      "text": "Advice:\n(Lifestyle / Rehab / Diet)",
+      "type": "printed",
+      "confidence": 0.99,
+      "region": "bottom_left_2"
+    },
+    {
+      "id": "instructions",
+      "text": "Instructions:\n• Plenty of fluids\n• Eat Papaya/ mangoes/ melons/ oranges/ grapes, kishmish and dates,\npalak/ vegetables",
+      "type": "printed",
+      "confidence": 0.99,
+      "region": "bottom_right_2"
+    }
+  ],
+  "overall_metrics": {
+    "average_confidence": 0.97,
+    "readability_score": 0.95
+  }
+}

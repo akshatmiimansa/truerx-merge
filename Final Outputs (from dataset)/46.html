@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+  body { font-family: 'Arial', sans-serif; line-height: 1.4; padding: 20px; background-color: #f0f0f0; }
+  .letterhead { background-color: white; padding: 40px; border-top: 5px solid #003366; max-width: 700px; margin: auto; box-shadow: 0 4px 8px rgba(0,0,0,0.1); position: relative; }
+  .header-row { display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 30px; border-bottom: 1px solid #ccc; padding-bottom: 10px; }
+  .logo { color: #003366; font-weight: bold; font-size: 1.5em; }
+  .address { font-size: 0.6em; text-align: right; color: #666; width: 50%; }
+  .content-row { display: flex; justify-content: space-between; margin-bottom: 20px; }
+  .handwritten { font-family: 'Segoe Print', 'Comic Sans MS', cursive; color: #2c3e50; }
+  .confidence-high { color: #008000; } /* >= 0.85 */
+  .confidence-med { color: #d4a017; } /* 0.70 - 0.84 */
+  .confidence-low { color: #ff0000; } /* < 0.70 */
+  .center { text-align: center; }
+  .arrow { font-size: 1.5em; margin: 5px 0; }
+</style>
+</head>
+<body>
+
+<div class="letterhead">
+
+  <div class="header-row">
+    <div class="logo confidence-high">
+      AIG<br>HOSPITALS
+    </div>
+    <div class="address confidence-high">
+      Mindspace Road, Gachibowli, Hyderabad,<br>
+      Telangana - 500032, Tel: +91 40 4244 4222,<br>
+      info@aighospitals.com | www.aighospitals.com
+    </div>
+  </div>
+
+  <div class="content-row">
+    <div class="handwritten">
+      <span class="confidence-high">Mrs : Ratna Harisri 58/F</span><br>
+      <span class="confidence-high">UHID - 2000243847</span>
+    </div>
+    <div class="handwritten" style="text-align: right;">
+      <span class="confidence-high">Dr. Srinivas kishor</span><br>
+      <span class="confidence-high">AG hospital</span>
+    </div>
+  </div>
+
+  <div class="center handwritten" style="margin: 60px 0;">
+    <div class="confidence-high" style="font-size: 1.2em;">Inj : AmbiSome 50mg - 120</div>
+    <div class="confidence-high arrow">↓</div>
+    <div class="confidence-high" style="font-size: 1.1em;">[ inj : Amphotericin ]</div>
+  </div>
+
+  <div class="content-row" style="margin-top: 100px; justify-content: flex-end;">
+    <div class="handwritten" style="text-align: right;">
+      <span class="confidence-high">Dr. Sankeerth (CDMO)</span><br>
+      <span class="confidence-high">5117</span><br>
+      <span class="confidence-high">15 - 5 - 21</span><br>
+      <span class="confidence-med">{{SIGNATURE}} nath</span>
+    </div>
+  </div>
+
+</div>
+
+</body>
+</html>

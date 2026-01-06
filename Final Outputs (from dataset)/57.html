@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<style>
+  body { font-family: 'Courier New', monospace; padding: 20px; background-color: #f4f4f4; }
+  .document-container { background: white; padding: 30px; border: 1px solid #ccc; max-width: 600px; margin: auto; box-shadow: 0 4px 8px rgba(0,0,0,0.1); }
+  .line { margin-bottom: 15px; white-space: pre-wrap; display: block; }
+  .divider { border-bottom: 2px solid black; margin: 10px 0; }
+  
+  /* Confidence Color Classes */
+  .conf-high { color: #008000; font-weight: bold; } /* Green >= 85 */
+  .conf-med { color: #d4ac0d; font-weight: bold; }  /* Yellow >= 70 < 85 */
+  .conf-low { color: #c0392b; font-weight: bold; }  /* Red < 70 */
+  
+  .typed { font-family: sans-serif; }
+  .handwritten { font-family: 'Brush Script MT', cursive; font-size: 1.2em; }
+  .meta { font-size: 0.8em; color: #666; margin-top: 20px; border-top: 1px dashed #ccc; padding-top: 10px; }
+</style>
+</head>
+<body>
+
+<div class="document-container">
+
+  <div class="line typed">
+    <span class="conf-high">Dr B. Who</span><br>
+    <span class="conf-high">Farmstreet 12</span><br>
+    <span class="conf-high">Kirkville</span><br>
+    <span class="conf-high">tel. 3876</span>
+  </div>
+
+  <div class="divider"></div>
+
+  <div class="line">
+    <span class="typed conf-high">R/</span>
+    <span style="float: right;">
+        <span class="typed conf-high">date</span> 
+        <span class="handwritten conf-high">1 Nov 1994</span>
+    </span>
+  </div>
+
+  <div class="line handwritten">
+    <span class="conf-high">Digoxin 0.125 mg</span>
+  </div>
+
+  <div class="line handwritten">
+    <span class="conf-high">tablets</span> <span class="conf-high">da</span> <span class="conf-high">no. 7</span>
+  </div>
+
+  <div class="line handwritten">
+    <span class="conf-high">S 1</span> <span class="conf-high">dd</span> <span class="conf-high">1 tablet</span>
+  </div>
+
+  <div class="line handwritten" style="text-align: right; margin-top: 30px;">
+    <span class="conf-med">B. Who {{SIGNATURE}}</span>
+  </div>
+
+  <div class="line" style="margin-top: 40px;">
+    <span class="typed conf-high">Ms/Mr</span> <span class="handwritten conf-high">Patient 30</span>
+  </div>
+
+  <div class="line">
+    <span class="typed conf-high">address:</span>
+  </div>
+
+  <div class="line">
+    <span class="typed conf-high">age:</span> <span class="handwritten conf-high">70 years</span>
+  </div>
+
+</div>
+
+<div class="meta">
+  <strong>LEGEND:</strong><br>
+  <span class="conf-high">Green</span>: High Confidence (≥85%) - Clear text/handwriting.<br>
+  <span class="conf-med">Yellow</span>: Medium Confidence (70-84%) - Ambiguous strokes or messy signature.<br>
+  <span class="conf-low">Red</span>: Low Confidence (<70%) - Unreadable/Guess.<br>
+</div>
+
+</body>
+</html>

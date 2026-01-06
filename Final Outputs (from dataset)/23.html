@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+  body { font-family: monospace; white-space: pre-wrap; background-color: #f4f4f4; padding: 20px; }
+  .doc-container { background-color: white; padding: 40px; border: 1px solid #ccc; max-width: 600px; box-shadow: 2px 2px 10px rgba(0,0,0,0.1); }
+  .high-conf { color: #008000; font-weight: bold; } /* >= 85% */
+  .med-conf { color: #D4AF37; } /* 70-84% */
+  .low-conf { color: #cc0000; text-decoration: underline dotted; } /* < 70% */
+  .stamp { color: #000080; }
+  .annotation { color: #555; font-style: italic; font-size: 0.8em; }
+  .section-break { margin-bottom: 15px; display: block; }
+</style>
+</head>
+<body>
+
+<div class="doc-container">
+
+  <div class="section-break">
+    <span class="high-conf stamp">24 MAY 2017</span>
+  </div>
+
+  <div class="section-break">
+    <span class="annotation">{{CIRCLED}}</span> <span class="high-conf">36</span><br><br>
+    <span class="high-conf">Gastritis x 1 week.</span>
+  </div>
+
+  <div class="section-break">
+    <span class="high-conf">Pain Abdomen</span><br>
+    <span class="low-conf">Increased</span> <span class="high-conf">on food intake</span><br><br>
+    <span class="high-conf">Headache</span> <span class="high-conf">x</span> <span class="high-conf">3 days.</span>
+  </div>
+
+  <div class="section-break">
+    <span class="high-conf">{{UNDERLINE}} Rx.</span><br><br>
+    <span class="high-conf">T. Ranitidine 150mg BD x 5 Days</span><br>
+    <span class="high-conf">T. Paracetamol 500mg TDS x 5 days</span>
+  </div>
+
+  <div class="section-break" style="text-align: right; margin-top: 40px;">
+    <span class="high-conf">{{SIGNATURE}} Aditya</span> <span class="annotation">{{UNDERLINE}}</span>
+  </div>
+
+</div>
+
+</body>
+</html>

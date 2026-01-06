@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+  body { font-family: 'Courier New', monospace; line-height: 1.4; padding: 20px; background-color: #f5f5f5; }
+  .document { background-color: white; padding: 30px; border: 1px solid #ccc; max-width: 600px; margin: auto; box-shadow: 2px 2px 10px rgba(0,0,0,0.1); }
+  .segment { white-space: pre-wrap; margin-bottom: 12px; }
+  .center { text-align: center; }
+  .row { display: flex; justify-content: space-between; align-items: flex-start; }
+  .col-left { width: 40%; }
+  .col-right { width: 55%; }
+  .confidence-high { color: #008000; font-weight: bold; } /* >= 0.85 */
+  .confidence-med { color: #d4a017; font-weight: bold; } /* 0.70 - 0.84 */
+  .confidence-low { color: #ff0000; font-weight: bold; } /* < 0.70 */
+  .hr-line { border-bottom: 1px solid #eee; margin: 15px 0; }
+  .bold { font-weight: 800; color: black; } /* Emulate bold typed text */
+</style>
+</head>
+<body>
+
+<div class="document">
+  
+  <div class="segment center">
+    <span class="confidence-high bold">Medical prescription by</span><br>
+    <span class="confidence-high bold">Klippa Medical Center</span><br>
+    <span class="confidence-high">Lubeckweg 2, 9723HE</span><br>
+    <span class="confidence-high">Groningen, The Netherlands</span>
+  </div>
+
+  <div class="hr-line"></div>
+
+  <div class="segment">
+    <div class="row">
+      <div class="col-left"><span class="confidence-high bold">Patiënt name:</span></div>
+      <div class="col-right"><span class="confidence-high">Mario Carlos van der Vaart</span></div>
+    </div>
+    <div class="row">
+      <div class="col-left"><span class="confidence-high bold">Patiënt age:</span></div>
+      <div class="col-right"><span class="confidence-high">38</span></div>
+    </div>
+    <div class="row">
+      <div class="col-left"><span class="confidence-high bold">Date:</span></div>
+      <div class="col-right"><span class="confidence-high">20-01-2025</span></div>
+    </div>
+  </div>
+
+  <div class="hr-line"></div>
+
+  <div class="segment row">
+    <div class="col-left" style="font-size: 2em; font-family: serif;">Rx</div>
+    <div class="col-right">
+        <span class="confidence-high">Paracetamol - 50mg</span><br>
+        <span class="confidence-high">Ibuprofen - 150mg</span>
+    </div>
+  </div>
+
+  <div class="hr-line" style="margin-top: 50px;"></div>
+
+  <div class="segment">
+    <span class="confidence-high bold">Signed by:</span>
+  </div>
+  
+  <div class="segment row" style="align-items: flex-end;">
+    <div class="col-left">
+        <span class="confidence-high">Dr. Bill Andrew Balmer</span>
+    </div>
+    <div class="col-right" style="text-align: right;">
+        <span class="confidence-high">{{SIGNATURE}}</span>
+    </div>
+  </div>
+
+</div>
+
+</body>
+</html>

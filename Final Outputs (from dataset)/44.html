@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+  body { font-family: 'Courier New', monospace; line-height: 1.6; padding: 20px; background-color: #f5f5f5; }
+  .document { background-color: #fffaf0; padding: 40px; border: 1px solid #d3d3d3; max-width: 700px; margin: auto; box-shadow: 2px 2px 10px rgba(0,0,0,0.1); }
+  .segment { margin-bottom: 10px; font-size: 1.1em; }
+  .confidence-high { color: #008000; } /* >= 0.85 */
+  .confidence-med { color: #d4a017; } /* 0.70 - 0.84 */
+  .confidence-low { color: #ff0000; } /* < 0.70 */
+  .underline { text-decoration: underline; }
+  .strikethrough { text-decoration: line-through; color: #ff0000; }
+  .handwritten { font-family: 'Brush Script MT', cursive; }
+</style>
+</head>
+<body>
+
+<div class="document">
+
+  <div class="segment handwritten">
+    <span class="confidence-high">We find </span>
+    <span class="confidence-med">Lenord F </span>
+    <span class="confidence-med underline">Hubbard</span>
+    <span class="confidence-high"> suffering</span>
+  </div>
+
+  <div class="segment handwritten">
+    <span class="confidence-high">with </span>
+    <span class="confidence-high underline">Diabetes</span>
+    <span class="confidence-high"> mellitus, </span>
+    <span class="confidence-med">Diarrhoea &</span>
+  </div>
+
+  <div class="segment handwritten">
+    <span class="confidence-med">Chronic articular Rheumatism which</span>
+  </div>
+
+  <div class="segment handwritten">
+    <span class="confidence-med">together disables him from </span>
+    <span class="confidence-low strikethrough">manual</span>
+    <span class="confidence-high"> hard</span>
+  </div>
+
+  <div class="segment handwritten">
+    <span class="confidence-high">manual labor, in-fact, cant do but little</span>
+  </div>
+
+  <div class="segment handwritten">
+    <span class="confidence-high">& we recommend that he be</span>
+  </div>
+
+  <div class="segment handwritten">
+    <span class="confidence-high">placed on the 3d class pension</span>
+  </div>
+
+  <div class="segment handwritten">
+    <span class="confidence-high">Roll</span>
+  </div>
+
+  <div class="segment handwritten" style="margin-top: 30px; text-align: center;">
+    <span class="confidence-med">Resptfly</span><br>
+    <span class="confidence-low">{{SIGNATURE}}</span>
+  </div>
+
+</div>
+
+</body>
+</html>

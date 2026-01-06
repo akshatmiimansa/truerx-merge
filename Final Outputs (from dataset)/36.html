@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<style>
+  body { font-family: 'Courier New', monospace; line-height: 1.4; background: #f4f4f4; padding: 20px; }
+  .doc-container { background: white; padding: 40px; border: 1px solid #ccc; max-width: 800px; margin: auto; box-shadow: 0 0 10px rgba(0,0,0,0.1); }
+  .header { text-align: center; margin-bottom: 20px; border-bottom: 1px solid #eee; padding-bottom: 10px; }
+  .row { display: flex; justify-content: space-between; align-items: flex-end; margin-bottom: 15px; }
+  .med-row { display: flex; flex-wrap: wrap; margin-bottom: 20px; align-items: baseline; }
+  .med-name { flex: 2; min-width: 200px; }
+  .med-dosage { flex: 1; text-align: center; min-width: 100px; }
+  .med-duration { flex: 1; text-align: right; }
+  
+  /* Confidence Classes */
+  .conf-high { color: #008000; font-weight: bold; } /* >= 85 */
+  .conf-med { color: #b58900; } /* 70 - 84 */
+  .conf-low { color: #dc322f; text-decoration: underline wavy #dc322f; } /* < 70 */
+  
+  .meta { font-size: 0.8em; color: #666; }
+  .handwritten { font-family: 'Segoe Print', 'Ink Free', cursive; }
+  .underline { border-bottom: 1px solid #000; }
+  .symbol { font-style: normal; }
+</style>
+</head>
+<body>
+<div style="font-family: sans-serif; border: 1px solid #ccc; padding: 20px; background-color: #fff; max-width: 900px;">
+
+<div style="border-bottom: 2px solid #004080; padding-bottom: 10px; margin-bottom: 20px; display: flex; justify-content: space-between;"> <div style="color: #004080;"> <h2 style="margin: 0;">SumDra CLINIC</h2> </div> <div style="text-align: right; font-size: 0.9em;"> <h3 style="margin: 0; color: #000;">Dr. Ravindra Kumar</h3> <div style="color: #555;">MBBS, PGDCC, FNIC</div> </div> </div>
+
+<div style="display: flex; justify-content: space-between; margin-bottom: 20px;">
+
+<div style="width: 48%;">
+  <div style="margin-bottom: 10px;">
+    <span style="color: #daa520;">Mrs. Machlesh Devi 50/F</span><br>
+    <span style="color: #008000;">6/5/2021</span>
+  </div>
+  
+  <div style="background-color: #f0f8ff; padding: 10px; border-radius: 5px;">
+    <div><span style="color: #008000;">SpO2 - 89 on RA</span></div>
+    <div><span style="color: #008000;">HR - 80 bpm</span></div>
+  </div>
+</div>
+
+<div style="width: 48%; text-align: left;">
+  <div style="color: #daa520;">F/c/o Covid-19 +ve</div>
+  <div style="margin-top: 5px;">
+    <span style="color: #daa520;">with c/o shortness</span><br>
+    <span style="color: #daa520;">of Breath</span><br>
+    <span style="color: #daa520;">chest pain</span><br>
+    <span style="color: #b22222;">Fever</span>
+  </div>
+</div>
+</div>
+
+<hr style="border: 0; border-top: 1px solid #eee; margin: 20px 0;">
+
+<div style="display: flex;">
+
+<div style="width: 25%; border-right: 1px dashed #ccc; padding-right: 10px;">
+  <div style="color: #008000; font-weight: bold; text-decoration: underline;">Adv</div>
+  <ul style="list-style: none; padding-left: 0; line-height: 1.8;">
+    <li style="color: #008000;">CBC</li>
+    <li style="color: #008000;">Ck/CkMB</li>
+    <li style="color: #008000;">Trop-I</li>
+    <li style="color: #008000;">PRO-BNP</li>
+    <li style="color: #008000;">LFT</li>
+    <li style="color: #008000;">CRP</li>
+    <li style="color: #daa520;">R/w Report</li>
+  </ul>
+  
+  <div style="margin-top: 30px; border-top: 1px solid #ccc; padding-top: 10px;">
+    <div style="color: #daa520;">Inj Tazact 4.5 g I/v TDS</div>
+    <div style="color: #daa520;">(8 hrly)</div>
+  </div>
+</div>
+
+<div style="width: 75%; padding-left: 20px;">
+  <div style="font-size: 1.5em; font-weight: bold; margin-bottom: 10px;">Rx</div>
+  
+  <ol style="line-height: 2.0;">
+    <li>
+      <span style="color: #008000;">Inj Clexane 60 s/c</span>
+      <span style="float: right; color: #008000;">_____________|</span>
+    </li>
+    <li>
+      <span style="color: #008000;">Cap - Doxy - 100 mg BD</span>
+      <span style="float: right; color: #008000;">_____________|</span>
+    </li>
+    <li>
+      <span style="color: #daa520;">Tab mth - 16 mg BD</span>
+      <span style="float: right; color: #008000;">_____________|</span>
+    </li>
+    <li>
+      <span style="color: #daa520;">Tab MONTAIR - Fx OD</span>
+      <span style="float: right; color: #008000;">_____________|</span>
+    </li>
+    <li>
+      <span style="color: #008000;">Tab Vit C 500 BD</span>
+      <span style="float: right; color: #008000;">_____________|</span>
+    </li>
+    <li>
+      <span style="color: #008000;">Tab Zincovit OD</span>
+      <span style="float: right; color: #008000;">_____________|</span>
+    </li>
+    <li>
+      <span style="color: #daa520;">Tab METOLAR XL 25 mg</span>
+      <span style="float: right; color: #008000;">_____________|</span>
+    </li>
+    <li>
+      <span style="color: #daa520;">Tab Envas 5 mg OD</span>
+      <span style="float: right; color: #008000;">_____________|</span>
+    </li>
+    <li>
+      <span style="color: #b22222;">Tab Xarelto 10 mg</span>
+      <span style="float: right; color: #008000;">_____________|</span>
+    </li>
+    <li>
+      <span style="color: #daa520;">Complete Bed rest 5 dys</span>
+    </li>
+    <li>
+      <span style="color: #daa520;">Nebulize with Duolin & Budecort</span>
+    </li>
+  </ol>
+</div>
+</div>
+
+<div style="margin-top: 30px; font-size: 0.8em; color: #666; border-top: 1px solid #ccc; padding-top: 10px; text-align: center;"> Heart & Diabetes, Hypertension, Asthma, General Medicine, Fever, Obesity Clinic
+
+
+Pathology Lab Collection Centre </div>
+
+</div>
+</body>
+</html>

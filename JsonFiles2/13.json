@@ -1,0 +1,110 @@
+{
+  "image_metadata": {
+    "width": 1024,
+    "height": 794
+  },
+  "ocr_segments": [
+    {
+      "id": "header_history",
+      "text": "History and complaints",
+      "type": "printed",
+      "confidence": 0.99,
+      "region": "top_left"
+    },
+    {
+      "id": "history_note_1",
+      "text": "H/o of # 2nd MT (R) foot",
+      "type": "handwritten",
+      "confidence": 0.85,
+      "region": "top_right",
+      "notes": "# denotes fracture, MT denotes Metatarsal, (R) denotes Right"
+    },
+    {
+      "id": "history_date",
+      "text": "DOI : 14/04/17",
+      "type": "handwritten",
+      "confidence": 0.88,
+      "region": "top_right",
+      "notes": "DOI likely Date of Injury or DOA Date of Admission"
+    },
+    {
+      "id": "exam_note",
+      "text": "Keep in cast",
+      "type": "handwritten",
+      "confidence": 0.75,
+      "region": "mid_center",
+      "notes": "Written between Examination and Drug orders sections"
+    },
+    {
+      "id": "diag_note",
+      "text": "Check Xray done",
+      "type": "handwritten",
+      "confidence": 0.82,
+      "region": "mid_left",
+      "notes": "Large handwriting across Diagnosis section"
+    },
+    {
+      "id": "rx_header",
+      "text": "Drug orders:",
+      "type": "printed",
+      "confidence": 0.99,
+      "region": "mid_right_header"
+    },
+    {
+      "id": "rx_note_header",
+      "text": "Adv {{UNDERLINE}}",
+      "type": "handwritten",
+      "confidence": 0.90,
+      "region": "mid_right",
+      "notes": "Adv likely Advice"
+    },
+    {
+      "id": "rx_note_1",
+      "text": "Continue with splint",
+      "type": "handwritten",
+      "confidence": 0.65,
+      "region": "mid_right",
+      "notes": "'splint' is low confidence, interpreted based on stroke pattern (s-l-i-n-t) and context"
+    },
+    {
+      "id": "rx_note_2",
+      "text": "Review SOS @ 30/05/17",
+      "type": "handwritten",
+      "confidence": 0.85,
+      "region": "mid_right"
+    },
+    {
+      "id": "rx_note_3",
+      "text": "Gait training",
+      "type": "handwritten",
+      "confidence": 0.55,
+      "region": "mid_right_bottom",
+      "notes": "Highly ambiguous scrawl; 'Gait training' fits rehab context and tall letter strokes"
+    },
+    {
+      "id": "investigation_header",
+      "text": "Investigations:",
+      "type": "printed",
+      "confidence": 0.99,
+      "region": "bottom_center"
+    },
+    {
+      "id": "investigation_note",
+      "text": "Xray LS Spine (AP/Lat)",
+      "type": "handwritten",
+      "confidence": 0.80,
+      "region": "bottom_right"
+    },
+    {
+      "id": "signature",
+      "text": "{{SIGNATURE}}",
+      "type": "mark",
+      "confidence": 1.0,
+      "region": "bottom_right_corner"
+    }
+  ],
+  "overall_metrics": {
+    "average_confidence": 0.81,
+    "readability_score": 0.6
+  }
+}

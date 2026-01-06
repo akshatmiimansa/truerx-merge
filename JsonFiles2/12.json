@@ -1,0 +1,163 @@
+{
+  "image_metadata": {
+    "width": 1024,
+    "height": 907
+  },
+  "ocr_segments": [
+    {
+      "id": "header_left_1",
+      "text": "History and complaints:",
+      "type": "printed",
+      "confidence": 0.99,
+      "region": "top_left"
+    },
+    {
+      "id": "header_left_2",
+      "text": "Examination:",
+      "type": "printed",
+      "confidence": 0.99,
+      "region": "top_left"
+    },
+    {
+      "id": "header_left_3",
+      "text": "Provisional/Final Diagnosis:",
+      "type": "printed",
+      "confidence": 0.99,
+      "region": "mid_left"
+    },
+    {
+      "id": "header_left_4",
+      "text": "Nutritional Screening :",
+      "type": "printed",
+      "confidence": 0.99,
+      "region": "mid_left"
+    },
+    {
+      "id": "header_left_5",
+      "text": "Advice:\n(Lifestyle / Rehab / Diet)",
+      "type": "printed",
+      "confidence": 0.99,
+      "region": "bottom_left"
+    },
+    {
+      "id": "header_left_6",
+      "text": "Follow up:\nDate: ______\nTime: ______\nContact: ______",
+      "type": "printed",
+      "confidence": 0.99,
+      "region": "bottom_left_corner",
+      "notes": "Blank lines for Date, Time, Contact."
+    },
+    {
+      "id": "col_right_symptoms",
+      "text": "Symptoms:\nFever (2 days)\nSemiformed Stools (2 days)\nRunny nose (7 days)",
+      "type": "printed",
+      "confidence": 0.99,
+      "region": "top_right"
+    },
+    {
+      "id": "col_right_findings",
+      "text": "Findings:\nChest clear\nAbdomen soft\nThroat Congested",
+      "type": "printed",
+      "confidence": 0.99,
+      "region": "top_right"
+    },
+    {
+      "id": "col_right_notes",
+      "text": "Notes:\nHistory of allergic cough",
+      "type": "printed",
+      "confidence": 0.99,
+      "region": "top_right"
+    },
+    {
+      "id": "floating_header_drug_orders",
+      "text": "Drug orders:",
+      "type": "printed",
+      "confidence": 0.99,
+      "region": "center",
+      "notes": "Floating text label."
+    },
+    {
+      "id": "col_right_diagnosis",
+      "text": "Diagnosis:\nFever (Inv)\nURTI Upper Respiratory Tract\nInfection",
+      "type": "printed",
+      "confidence": 0.99,
+      "region": "top_right"
+    },
+    {
+      "id": "meds_header",
+      "text": "Medicines:",
+      "type": "printed",
+      "confidence": 0.99,
+      "region": "mid_right"
+    },
+    {
+      "id": "med_1",
+      "text": "1. Suspension Meftal P:\nMEFENAMIC ACID(100 MG)\n4 ml - X SoS\nCan be given 6 hrly",
+      "type": "printed",
+      "confidence": 0.99,
+      "region": "mid_right"
+    },
+    {
+      "id": "med_2",
+      "text": "2. Suspension Enterogermina:\nMULTI-ANTIBIOTIC RESISTANT BACILLUS CLAUSII 2\nBILLION SPORES\n5 ml - Twice a day X 5 Days",
+      "type": "printed",
+      "confidence": 0.99,
+      "region": "mid_right"
+    },
+    {
+      "id": "med_3",
+      "text": "3. Syrup Allegra:\nFEXOFENADINE(30 MG)\n5 ml - Twice a day X 1 Week",
+      "type": "printed",
+      "confidence": 0.99,
+      "region": "mid_right"
+    },
+    {
+      "id": "med_4",
+      "text": "4. Tablet Montair (4 mg):\nMONTELUKAST(4 MG)\n1 tablet - Once a day X 4 Weeks",
+      "type": "printed",
+      "confidence": 0.99,
+      "region": "mid_right"
+    },
+    {
+      "id": "med_5",
+      "text": "5. Syrup Zinconia:\nELEMENTAL ZINC(20 MG)\n5 ml - Once a day X 15 Days",
+      "type": "printed",
+      "confidence": 0.99,
+      "region": "mid_right"
+    },
+    {
+      "id": "med_6_handwritten",
+      "text": "6. Nasoclear sal\ndrops 4 d\nsos in\neach n",
+      "type": "handwritten",
+      "confidence": 0.70,
+      "region": "mid_right",
+      "notes": "Text is cut off or scrawled. 'sal' likely saline. 'n' likely nostril."
+    },
+    {
+      "id": "med_7_handwritten",
+      "text": "7. CANDID ear dr\n4 drops twic a day in b\near x 10 da",
+      "type": "handwritten",
+      "confidence": 0.75,
+      "region": "bottom_right_corner",
+      "notes": "'CANDID' is clear block caps. 'dr' likely drops. 'twic' is twice. 'b' likely both. 'da' is days."
+    },
+    {
+      "id": "instructions",
+      "text": "Instructions:\n• Temperature charting 6 hrly\n• Plenty of fluids\n• Watch for any additional symptoms\n• In case fever persists for >72 hrs then investigate.\n• Avoid milk and milk products for 3 days",
+      "type": "printed",
+      "confidence": 0.99,
+      "region": "bottom_center"
+    },
+    {
+      "id": "investigations_header",
+      "text": "Investigations:",
+      "type": "printed",
+      "confidence": 0.99,
+      "region": "bottom_center_floating"
+    }
+  ],
+  "overall_metrics": {
+    "average_confidence": 0.95,
+    "readability_score": 0.90
+  }
+}

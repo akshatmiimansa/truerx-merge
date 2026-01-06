@@ -1,0 +1,657 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prescription Viewer & Editor</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 20px;
+        }
+        
+        .container {
+            max-width: 1800px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+            overflow: hidden;
+        }
+        
+        .header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 30px;
+        }
+        
+        .header h1 {
+            font-size: 2em;
+            margin-bottom: 10px;
+        }
+        
+        .header p {
+            opacity: 0.9;
+            font-size: 0.95em;
+        }
+        
+        .file-loader {
+            padding: 30px;
+            background: #f8f9fa;
+            border-bottom: 2px solid #e9ecef;
+        }
+        
+        .file-inputs {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+            margin-bottom: 20px;
+        }
+        
+        .file-input-group {
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            border: 2px dashed #667eea;
+        }
+        
+        .file-input-group label {
+            display: block;
+            font-weight: 600;
+            color: #333;
+            margin-bottom: 10px;
+        }
+        
+        .file-input-group input {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        
+        .controls {
+            padding: 20px 30px;
+            background: #f8f9fa;
+            border-bottom: 2px solid #e9ecef;
+            display: flex;
+            align-items: center;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+        
+        .control-group {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        
+        .control-group label {
+            font-weight: 600;
+            color: #333;
+        }
+        
+        select {
+            padding: 10px 15px;
+            border: 2px solid #667eea;
+            border-radius: 8px;
+            font-size: 1em;
+            min-width: 200px;
+            cursor: pointer;
+            background: white;
+        }
+        
+        .confidence-display {
+            padding: 10px 20px;
+            background: white;
+            border-radius: 8px;
+            font-weight: 600;
+            border: 2px solid #ddd;
+        }
+
+        .mode-toggle {
+            padding: 10px 20px;
+            background: #667eea;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            font-weight: 600;
+            transition: all 0.3s;
+        }
+
+        .mode-toggle:hover {
+            background: #5568d3;
+        }
+
+        .mode-toggle.edit-mode {
+            background: #51cf66;
+        }
+
+        .mode-toggle.edit-mode:hover {
+            background: #40c057;
+        }
+        
+        .viewer-container {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 0;
+            min-height: 600px;
+        }
+        
+        .image-panel, .html-panel {
+            padding: 20px;
+            overflow: auto;
+        }
+        
+        .image-panel {
+            background: #2c3e50;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        
+        .image-panel img {
+            max-width: 100%;
+            max-height: 100%;
+            border-radius: 10px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+        }
+        
+        .html-panel {
+            background: #ecf0f1;
+            border-left: 2px solid #bdc3c7;
+            position: relative;
+        }
+
+        .panel-header {
+            background: white;
+            padding: 15px;
+            border-radius: 10px 10px 0 0;
+            border-bottom: 2px solid #667eea;
+            font-weight: 600;
+            color: #333;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .edit-indicator {
+            color: #51cf66;
+            font-size: 0.9em;
+            display: none;
+        }
+
+        .edit-indicator.active {
+            display: block;
+        }
+        
+        .html-preview {
+            background: white;
+            padding: 20px;
+            border-radius: 0 0 10px 10px;
+            min-height: calc(100% - 55px);
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            outline: none;
+        }
+
+        .html-preview.editable {
+            border: 3px solid #51cf66;
+            cursor: text;
+        }
+
+        .html-preview.editable:focus {
+            box-shadow: 0 0 0 4px rgba(81, 207, 102, 0.2);
+        }
+        
+        .action-buttons {
+            padding: 20px 30px;
+            background: #f8f9fa;
+            display: flex;
+            gap: 15px;
+            border-top: 2px solid #e9ecef;
+        }
+        
+        .btn {
+            padding: 12px 30px;
+            border: none;
+            border-radius: 8px;
+            font-size: 1em;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+        
+        .btn-primary {
+            background: #667eea;
+            color: white;
+        }
+        
+        .btn-primary:hover {
+            background: #5568d3;
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(102, 126, 234, 0.4);
+        }
+        
+        .btn-success {
+            background: #51cf66;
+            color: white;
+        }
+        
+        .btn-success:hover {
+            background: #40c057;
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(81, 207, 102, 0.4);
+        }
+        
+        .btn-secondary {
+            background: #868e96;
+            color: white;
+        }
+        
+        .btn-secondary:hover {
+            background: #6c757d;
+        }
+
+        .btn:disabled {
+            opacity: 0.5;
+            cursor: not-allowed;
+        }
+
+        .btn:disabled:hover {
+            transform: none;
+            box-shadow: none;
+        }
+        
+        .placeholder {
+            text-align: center;
+            color: #868e96;
+            padding: 50px;
+            font-size: 1.1em;
+        }
+        
+        .status-message {
+            padding: 15px;
+            margin: 20px 30px;
+            border-radius: 8px;
+            font-weight: 600;
+        }
+        
+        .status-success {
+            background: #d3f9d8;
+            color: #2b8a3e;
+            border: 2px solid #51cf66;
+        }
+        
+        .status-error {
+            background: #ffe3e3;
+            color: #c92a2a;
+            border: 2px solid #ff6b6b;
+        }
+
+        .editing-toolbar {
+            background: white;
+            padding: 10px 15px;
+            border-radius: 8px;
+            margin-bottom: 10px;
+            display: none;
+            gap: 10px;
+            flex-wrap: wrap;
+            border: 2px solid #51cf66;
+        }
+
+        .editing-toolbar.active {
+            display: flex;
+        }
+
+        .toolbar-btn {
+            padding: 8px 15px;
+            background: #f1f3f5;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 0.9em;
+            transition: all 0.2s;
+        }
+
+        .toolbar-btn:hover {
+            background: #e9ecef;
+        }
+
+        .toolbar-separator {
+            width: 1px;
+            background: #ddd;
+            margin: 0 5px;
+        }
+        
+        @media print {
+            body {
+                background: white !important;
+                margin: 0;
+                padding: 0;
+            }
+            .container {
+                box-shadow: none;
+                border-radius: 0;
+                margin: 0;
+                padding: 0;
+            }
+            .header, .file-loader, .controls, .action-buttons, .image-panel, .editing-toolbar, .status-message {
+                display: none !important;
+            }
+            .html-panel {
+                display: block !important;
+                position: static;
+                padding: 0;
+                border: none;
+            }
+            .panel-header {
+                display: none !important;
+            }
+            .html-preview {
+                border: none;
+                border-radius: 0;
+                box-shadow: none;
+                padding: 20px;
+                min-height: auto;
+                background: white;
+                outline: none;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>📋 Prescription Viewer & Editor</h1>
+            <p>Load, view, edit directly (like Word), and export digital prescriptions</p>
+        </div>
+        
+        <div class="file-loader">
+            <div class="file-inputs">
+                <div class="file-input-group">
+                    <label>📁 Load Images (from data folder)</label>
+                    <input type="file" id="imageInput" accept="image/*" multiple>
+                </div>
+                <div class="file-input-group">
+                    <label>📄 Load HTML Files (from Final Outputs)</label>
+                    <input type="file" id="htmlInput" accept=".html" multiple>
+                </div>
+            </div>
+        </div>
+        
+        <div class="controls">
+            <div class="control-group">
+                <label>Select Prescription:</label>
+                <select id="prescriptionSelect" disabled>
+                    <option>Load files first...</option>
+                </select>
+            </div>
+            <div class="confidence-display" id="confidenceDisplay">
+                Confidence: N/A
+            </div>
+            <button class="mode-toggle" id="modeToggle">🖊️ Enable Editing</button>
+        </div>
+
+        <div class="editing-toolbar" id="editingToolbar">
+            <span style="font-weight: 600; color: #51cf66;">✏️ Edit Mode Active</span>
+            <span class="toolbar-separator"></span>
+            <button class="toolbar-btn" onclick="document.execCommand('bold')"><b>Bold</b></button>
+            <button class="toolbar-btn" onclick="document.execCommand('italic')"><i>Italic</i></button>
+            <button class="toolbar-btn" onclick="document.execCommand('underline')"><u>Underline</u></button>
+            <span class="toolbar-separator"></span>
+            <button class="toolbar-btn" onclick="document.execCommand('undo')">↶ Undo</button>
+            <button class="toolbar-btn" onclick="document.execCommand('redo')">↷ Redo</button>
+        </div>
+        
+        <div class="viewer-container">
+            <div class="image-panel">
+                <div class="placeholder" id="imagePlaceholder">
+                    🖼️ Original prescription image will appear here
+                </div>
+                <img id="imageDisplay" style="display: none;">
+            </div>
+            <div class="html-panel">
+                <div class="panel-header">
+                    <span>Digital Prescription</span>
+                    <span class="edit-indicator" id="editIndicator">✏️ Click to edit directly</span>
+                </div>
+                <div class="html-preview" id="htmlPreview" contenteditable="false">
+                    <div class="placeholder">📄 Digital prescription will appear here<br><br>Enable editing mode to modify content directly</div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="action-buttons">
+            <button class="btn btn-primary" id="saveChanges">💾 Save Changes</button>
+            <button class="btn btn-success" id="savePDF">💾 Save Current View as PDF</button>
+            <button class="btn btn-secondary" id="resetHTML">↺ Reset to Original</button>
+        </div>
+        
+        <div id="statusMessage" style="display: none;"></div>
+    </div>
+
+    <script>
+        // Data storage
+        let imageFiles = {};
+        let htmlFiles = {};
+        let currentPrescription = null;
+        let originalHTML = {};
+        let isEditMode = false;
+        
+        // DOM elements
+        const imageInput = document.getElementById('imageInput');
+        const htmlInput = document.getElementById('htmlInput');
+        const prescriptionSelect = document.getElementById('prescriptionSelect');
+        const imageDisplay = document.getElementById('imageDisplay');
+        const imagePlaceholder = document.getElementById('imagePlaceholder');
+        const htmlPreview = document.getElementById('htmlPreview');
+        const modeToggle = document.getElementById('modeToggle');
+        const savePDF = document.getElementById('savePDF');
+        const resetHTML = document.getElementById('resetHTML');
+        const saveChanges = document.getElementById('saveChanges');
+        const confidenceDisplay = document.getElementById('confidenceDisplay');
+        const statusMessage = document.getElementById('statusMessage');
+        const editIndicator = document.getElementById('editIndicator');
+        const editingToolbar = document.getElementById('editingToolbar');
+        
+        // Extract prescription number from filename
+        function extractNumber(filename) {
+            const match = filename.match(/(\d+)\./);
+            return match ? match[1] : null;
+        }
+        
+        // Load image files
+        imageInput.addEventListener('change', (e) => {
+            imageFiles = {};
+            const files = Array.from(e.target.files);
+            
+            files.forEach(file => {
+                const num = extractNumber(file.name);
+                if (num) {
+                    imageFiles[num] = file;
+                }
+            });
+            
+            showStatus(`Loaded ${Object.keys(imageFiles).length} images`, 'success');
+            updatePrescriptionList();
+        });
+        
+        // Load HTML files
+        htmlInput.addEventListener('change', async (e) => {
+            htmlFiles = {};
+            originalHTML = {};
+            const files = Array.from(e.target.files);
+            
+            for (const file of files) {
+                const num = extractNumber(file.name);
+                if (num) {
+                    const content = await file.text();
+                    htmlFiles[num] = content;
+                    originalHTML[num] = content;
+                }
+            }
+            
+            showStatus(`Loaded ${Object.keys(htmlFiles).length} HTML files`, 'success');
+            updatePrescriptionList();
+        });
+        
+        // Update prescription dropdown
+        function updatePrescriptionList() {
+            const numbers = Object.keys(imageFiles).filter(num => htmlFiles[num]).sort((a, b) => parseInt(a) - parseInt(b));
+            
+            if (numbers.length === 0) {
+                prescriptionSelect.innerHTML = '<option>No matching files found</option>';
+                prescriptionSelect.disabled = true;
+                return;
+            }
+            
+            prescriptionSelect.innerHTML = numbers.map(num => 
+                `<option value="${num}">Prescription ${num}</option>`
+            ).join('');
+            prescriptionSelect.disabled = false;
+            
+            // Load first prescription
+            loadPrescription(numbers[0]);
+        }
+        
+        // Load and display prescription
+        async function loadPrescription(num) {
+            currentPrescription = num;
+            
+            // Disable edit mode when switching prescriptions
+            if (isEditMode) {
+                toggleEditMode();
+            }
+            
+            // Display image
+            const imageFile = imageFiles[num];
+            const imageURL = URL.createObjectURL(imageFile);
+            imageDisplay.src = imageURL;
+            imageDisplay.style.display = 'block';
+            imagePlaceholder.style.display = 'none';
+            
+            // Display HTML
+            const htmlContent = htmlFiles[num];
+            htmlPreview.innerHTML = htmlContent;
+            
+            // Extract and display confidence
+            extractConfidence(htmlContent);
+        }
+        
+        // Extract confidence level from HTML
+        function extractConfidence(html) {
+            const tempDiv = document.createElement('div');
+            tempDiv.innerHTML = html;
+            
+            const coloredElements = tempDiv.querySelectorAll('[style*="color"]');
+            let confidenceInfo = 'Confidence indicators found in HTML';
+            
+            if (coloredElements.length > 0) {
+                confidenceInfo = `${coloredElements.length} confidence-marked fields`;
+            }
+            
+            confidenceDisplay.textContent = `📊 ${confidenceInfo}`;
+        }
+        
+        // Prescription select change
+        prescriptionSelect.addEventListener('change', (e) => {
+            loadPrescription(e.target.value);
+        });
+        
+        // Toggle edit mode
+        modeToggle.addEventListener('click', toggleEditMode);
+        
+        function toggleEditMode() {
+            isEditMode = !isEditMode;
+            
+            if (isEditMode) {
+                htmlPreview.contentEditable = 'true';
+                htmlPreview.classList.add('editable');
+                modeToggle.classList.add('edit-mode');
+                modeToggle.textContent = '✅ Editing Enabled';
+                editIndicator.classList.add('active');
+                editingToolbar.classList.add('active');
+                htmlPreview.focus();
+                showStatus('Edit mode enabled - Click anywhere in the prescription to edit', 'success');
+            } else {
+                htmlPreview.contentEditable = 'false';
+                htmlPreview.classList.remove('editable');
+                modeToggle.classList.remove('edit-mode');
+                modeToggle.textContent = '🖊️ Enable Editing';
+                editIndicator.classList.remove('active');
+                editingToolbar.classList.remove('active');
+                
+                // Save changes to memory
+                htmlFiles[currentPrescription] = htmlPreview.innerHTML;
+                showStatus('Edit mode disabled - Changes saved', 'success');
+            }
+        }
+        
+        // Reset to original
+        resetHTML.addEventListener('click', () => {
+            if (currentPrescription && originalHTML[currentPrescription]) {
+                htmlPreview.innerHTML = originalHTML[currentPrescription];
+                htmlFiles[currentPrescription] = originalHTML[currentPrescription];
+                extractConfidence(originalHTML[currentPrescription]);
+                showStatus('Reset to original content', 'success');
+            }
+        });
+        
+        // Save changes
+        saveChanges.addEventListener('click', () => {
+            if (currentPrescription) {
+                htmlFiles[currentPrescription] = htmlPreview.innerHTML;
+                showStatus('Changes saved successfully!', 'success');
+            }
+        });
+        
+        // Save as PDF
+        savePDF.addEventListener('click', () => {
+            if (!currentPrescription || !htmlFiles[currentPrescription]) {
+                showStatus('No prescription loaded or saved. Please save changes first.', 'error');
+                return;
+            }
+            
+            // Temporarily set htmlPreview to saved content for printing
+            const originalContent = htmlPreview.innerHTML;
+            htmlPreview.innerHTML = htmlFiles[currentPrescription];
+            
+            // Trigger print dialog (user can choose "Save as PDF")
+            window.print();
+            
+            // Restore original content after a short delay to allow print dialog to open
+            setTimeout(() => {
+                htmlPreview.innerHTML = originalContent;
+                showStatus('Print dialog opened. Choose "Save as PDF" to export.', 'success');
+            }, 1000);
+        });
+        
+        // Auto-save on content change
+        htmlPreview.addEventListener('input', () => {
+            if (isEditMode) {
+                htmlFiles[currentPrescription] = htmlPreview.innerHTML;
+            }
+        });
+        
+        // Show status message
+        function showStatus(message, type) {
+            statusMessage.textContent = message;
+            statusMessage.className = `status-message status-${type}`;
+            statusMessage.style.display = 'block';
+            
+            setTimeout(() => {
+                statusMessage.style.display = 'none';
+            }, 3000);
+        }
+    </script>
+</body>
+</html>

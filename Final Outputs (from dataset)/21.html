@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<style>
+    body { font-family: 'Courier New', monospace; line-height: 1.5; background-color: #f4f4f4; padding: 20px; }
+    .ocr-container { background: white; padding: 30px; border-radius: 5px; box-shadow: 0 2px 5px rgba(0,0,0,0.1); max-width: 800px; margin: auto; }
+    .line { display: block; margin-bottom: 10px; white-space: pre-wrap; }
+    .high-conf { color: #008000; font-weight: bold; } /* >= 85% */
+    .med-conf { color: #DAA520; } /* 70% - 84% */
+    .low-conf { color: #FF0000; } /* < 70% */
+    .signature { color: #00008B; font-style: italic; }
+</style>
+</head>
+<body>
+
+<div class="ocr-container">
+    <div class="line">
+        <span class="high-conf">Severe sepsis with MODS (likely liver abscess with</span>
+    </div>
+    <div class="line">
+        <span class="high-conf">aspiration pneumonia ). He further needs hospital stay</span>
+    </div>
+    <div class="line">
+        <span class="high-conf">for about 8-10 days for complete recovery. This is to</span>
+    </div>
+    <div class="line">
+        <span class="high-conf">inform and kindly do the needful.</span>
+    </div>
+    <div class="line" style="text-align: center;">
+        <span class="high-conf">Thanking You .</span>
+    </div>
+    <div class="line" style="text-align: right; margin-top: 20px;">
+        <span class="signature">{{SIGNATURE}}</span>
+    </div>
+    <div class="line" style="text-align: right; font-size: 0.9em;">
+        <span class="high-conf">Dr. NAVEEN POLAVARAPU</span><br>
+        <span class="high-conf">MRCP (Lon), MRCP (Edin), MRCP (Gastro), CCST (Gastro)</span><br>
+        <span class="high-conf">Liver Transplant Fellowship</span><br>
+        <span class="high-conf">Consultant C</span><br>
+        <span class="med-conf">Transplant H      gist</span><br>
+        <span class="high-conf">Regd. No: 46206</span><br>
+        <span class="high-conf">Apollo Hospitals, Jubilee Hills, Hyd-96.</span>
+    </div>
+</div>
+
+</body>
+</html>

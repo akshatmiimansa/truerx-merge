@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<style>
+  body { font-family: 'Courier New', monospace; line-height: 1.4; background: #f4f4f4; padding: 20px; }
+  .doc-container { background: white; padding: 40px; border: 1px solid #ccc; max-width: 800px; margin: auto; box-shadow: 0 0 10px rgba(0,0,0,0.1); }
+  .header { text-align: center; margin-bottom: 20px; border-bottom: 1px solid #eee; padding-bottom: 10px; }
+  .row { display: flex; justify-content: space-between; align-items: flex-end; margin-bottom: 15px; }
+  .med-row { display: flex; flex-wrap: wrap; margin-bottom: 20px; align-items: baseline; }
+  .med-name { flex: 2; min-width: 200px; }
+  .med-dosage { flex: 1; text-align: center; min-width: 100px; }
+  .med-duration { flex: 1; text-align: right; }
+  
+  /* Confidence Classes */
+  .conf-high { color: #008000; font-weight: bold; } /* >= 85 */
+  .conf-med { color: #b58900; } /* 70 - 84 */
+  .conf-low { color: #dc322f; text-decoration: underline wavy #dc322f; } /* < 70 */
+  
+  .meta { font-size: 0.8em; color: #666; }
+  .handwritten { font-family: 'Segoe Print', 'Ink Free', cursive; }
+  .underline { border-bottom: 1px solid #000; }
+  .symbol { font-style: normal; }
+</style>
+</head>
+<body>
+<div style="font-family: 'Courier New', monospace; border: 1px solid #ccc; padding: 25px; background-color: #fff; max-width: 800px; line-height: 1.8;">
+
+<div style="display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 20px;"> <div style="border-bottom: 1px dashed #999; flex-grow: 1; text-align: center;"> <span style="color: #008000; font-weight: bold;">6 5 1979</span> </div> <div style="padding-left: 20px;"> <span style="color: #008000; font-weight: bold;">8</span> </div> </div>
+
+<div style="margin-bottom: 15px;"> <span style="color: #008000;">Received from</span> <span style="color: #008000; font-weight: bold; text-decoration: underline; margin-left: 10px;">R Dowd</span> </div>
+
+<div style="margin-bottom: 15px;"> <span style="color: #008000;">the sum of</span> <span style="color: #008000; font-weight: bold; border-bottom: 1px dotted #000; padding: 0 20px;">Three</span> <span style="color: #008000; float: right;">dollars</span> </div>
+
+<div style="margin-bottom: 15px; text-align: center;"> <span style="color: #008000; font-weight: bold; border-bottom: 1px dotted #000; padding: 0 40px;">Fifty</span> <span style="color: #008000; float: right;">cents</span> </div>
+
+<div style="margin-bottom: 25px;"> <span style="color: #008000;">being for</span> <span style="border-bottom: 1px dotted #000; padding: 0 10px; width: 100%;"> <span style="color: #008000; font-weight: bold;">Annual</span> <span style="color: #d4ac0d; font-weight: bold;">Sub</span> <span style="color: #008000; font-weight: bold;">1978/80</span> </span> </div>
+
+<div style="margin-bottom: 10px; text-align: center;"> <span style="color: #008000; font-weight: bold; letter-spacing: 1px;">COOMA LITTLE THEATRE</span> </div>
+
+<div style="display: flex; justify-content: space-between; align-items: flex-end; margin-top: 20px;">
+
+<div style="width: 60%;">
+  <div>
+    <span style="color: #008000;">per</span>
+    <span style="color: #b22222; font-style: italic; border-bottom: 1px solid #000; padding: 0 10px;">{{SIGNATURE}}</span>
+  </div>
+  <div style="margin-top: 15px; font-size: 1.5em; border-bottom: 2px solid #000; display: inline-block;">
+    <span style="color: #008000;">$ 3 . 50</span>
+  </div>
+</div>
+
+<div style="border: 1px solid #000; padding: 20px; text-align: center; width: 100px; height: 100px; display: flex; flex-direction: column; justify-content: center;">
+  <span style="color: #008000; font-size: 0.8em;">DUTY</span>
+  <span style="color: #008000; font-size: 0.8em;">STAMP</span>
+</div>
+</div>
+
+</div>
+</body>
+</html>

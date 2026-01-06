@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<style>
+  body { font-family: sans-serif; padding: 20px; background-color: #f0f0f0; }
+  .document { background: white; width: 100%; max-width: 900px; margin: auto; display: flex; border: 1px solid #ccc; box-shadow: 0 0 10px rgba(0,0,0,0.1); }
+  
+  /* Sidebar Styles */
+  .sidebar { width: 30%; background-color: #e6e6e6; padding: 20px; font-size: 0.85em; border-right: 2px solid #aaa; }
+  .sidebar-item { margin-bottom: 15px; display: flex; align-items: flex-start; }
+  .icon { margin-right: 8px; }
+  .appt-box { margin-top: 30px; border-top: 2px solid #999; padding-top: 10px; }
+  .underline-field { border-bottom: 2px solid #000; display: inline-block; min-width: 100px; margin-top: 5px; }
+
+  /* Main Content Styles */
+  .main { width: 70%; padding: 40px; position: relative; }
+  .handwritten { font-family: 'Comic Sans MS', 'Chalkboard SE', sans-serif; font-size: 1.3em; line-height: 1.6em; }
+  .bracket-group { display: flex; align-items: center; }
+  .bracket { font-size: 3em; font-weight: lighter; margin: 0 10px; color: #333; line-height: 0.8em; transform: scaleY(1.5); }
+  .footer { position: absolute; bottom: 10px; left: 0; width: 100%; text-align: center; font-size: 0.7em; color: #666; font-family: sans-serif; }
+
+  /* Confidence Colors */
+  .conf-high { color: #008000; } /* Green */
+  .conf-med { color: #b7950b; }  /* Yellow */
+  .conf-low { color: #c0392b; }  /* Red */
+  
+  .signature-block { margin-top: 50px; text-align: right; }
+</style>
+</head>
+<body>
+
+<div class="document">
+
+  <div class="sidebar">
+    <div class="sidebar-item">☺ <span class="conf-high">Ultrasonic Gum Treatment</span></div>
+    <div class="sidebar-item">☺ <span class="conf-high">Root Canal Treatment with Latest Techniques</span></div>
+    <div class="sidebar-item">☺ <span class="conf-high">Preventive Dentistry For Child Dental Health</span></div>
+    <div class="sidebar-item">☺ <span class="conf-high">Dental X-Rays</span></div>
+    <div class="sidebar-item">☺ <span class="conf-high">Tooth Bleaching & Stain Removing</span></div>
+    <div class="sidebar-item">☺ <span class="conf-high">Complete & Partial Dentures</span></div>
+    <div class="sidebar-item">☺ <span class="conf-high">Tooth Jewellery</span></div>
+    
+    <div class="appt-box">
+      <strong>Next Appointment</strong><br>
+      <div class="underline-field handwritten conf-high" style="border-bottom: 2px solid black;">26/1/2020.</div><br>
+      <div class="underline-field handwritten conf-high" style="border-bottom: 2px solid black;">1:30 pm.</div>
+    </div>
+  </div>
+
+  <div class="main handwritten">
+    
+    <div style="margin-bottom: 20px;">
+      <span class="conf-high" style="text-decoration: underline;">Adv.</span> 
+      <span class="conf-high">IOPA</span> 
+      <span class="conf-low">{{MARK_UNCLEAR}}</span> 
+      <span class="conf-high">48</span>
+    </div>
+
+    <div style="display: flex; align-items: center; margin-bottom: 20px;">
+      <div>
+        <span class="conf-high">- warm Saline rinses</span><br>
+        <span class="conf-high" style="margin-left: 60px;">1—1—1</span>
+      </div>
+      <div class="bracket">]</div>
+      <div class="conf-high">15 days.</div>
+    </div>
+
+    <div style="display: flex; align-items: center; margin-bottom: 30px;">
+      <div>
+        <span class="conf-high">- Clohex Plus Mouthwash</span><br>
+        <span class="conf-high" style="margin-left: 150px;">BD</span>
+      </div>
+      <div class="bracket">]</div>
+      <div class="conf-high">15 days</div>
+    </div>
+
+    <div style="margin-bottom: 10px;">
+      <span class="conf-high">Tab</span>
+    </div>
+    
+    <div style="margin-left: 40px; margin-bottom: 40px;">
+      <span class="conf-high">Ketorol DT</span> <span class="conf-high">sos.</span>
+    </div>
+
+    <div class="signature-block">
+      <span class="conf-high">Geetika</span><br>
+      <span class="conf-high" style="border-bottom: 2px solid black; display: inline-block;">22/1/2020</span>
+    </div>
+
+    <div class="footer">
+      <span class="conf-high">Not Valid For Medico Legal Purpose</span>
+    </div>
+  </div>
+
+</div>
+
+</body>
+</html>

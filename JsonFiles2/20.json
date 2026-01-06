@@ -1,0 +1,132 @@
+{
+  "image_metadata": {
+    "width": 1008,
+    "height": 1008
+  },
+  "ocr_segments": [
+    {
+      "id": "top_right_header",
+      "text": "TVD - P.O. CABG\nP/S - LVEF\n(3-17) 55 %",
+      "type": "handwritten",
+      "confidence": 0.85,
+      "region": "top_right",
+      "notes": "TVD=Triple Vessel Disease, CABG=Coronary Artery Bypass Graft. LVEF is visually messy but contextually strong with '55%'."
+    },
+    {
+      "id": "labs_left_1",
+      "text": "Sugar < F - 120\nPP",
+      "type": "handwritten",
+      "confidence": 0.80,
+      "region": "mid_left",
+      "notes": "Bracket groups F (Fasting) and PP (Post Prandial)."
+    },
+    {
+      "id": "labs_left_2",
+      "text": "{{CIRCLED}} P lipid pr.",
+      "type": "handwritten",
+      "confidence": 0.75,
+      "region": "mid_left",
+      "notes": "'P' inside circle, likely Plan or Patient."
+    },
+    {
+      "id": "med_1",
+      "text": "T. Ecosprin 75 mg - 1 daily - 9 pm",
+      "type": "handwritten",
+      "confidence": 0.95,
+      "region": "center"
+    },
+    {
+      "id": "med_2",
+      "text": "T. Clopitab 75 - 1 daily - 9 am",
+      "type": "handwritten",
+      "confidence": 0.95,
+      "region": "center"
+    },
+    {
+      "id": "diagnosis_right_1",
+      "text": "DM\nHT",
+      "type": "handwritten",
+      "confidence": 0.90,
+      "region": "mid_right",
+      "notes": "Aligned with Clopitab line. DM=Diabetes Mellitus, HT=Hypertension."
+    },
+    {
+      "id": "med_3",
+      "text": "T. Tonact TG 10 - 1 daily - 9 pm",
+      "type": "handwritten",
+      "confidence": 0.85,
+      "region": "center",
+      "notes": "'TG 10' is legible."
+    },
+    {
+      "id": "med_4",
+      "text": "T. Starpress XL 25 - 1 daily - 9 am",
+      "type": "handwritten",
+      "confidence": 0.95,
+      "region": "center"
+    },
+    {
+      "id": "diagnosis_right_2",
+      "text": "LAD - 100%\nRCA 80 -",
+      "type": "handwritten",
+      "confidence": 0.90,
+      "region": "mid_right",
+      "notes": "Angiography findings. '80 -' likely implies 80%."
+    },
+    {
+      "id": "med_5",
+      "text": "T. Ivabrad 5mg - 1 daily - 9 pm",
+      "type": "handwritten",
+      "confidence": 0.92,
+      "region": "center"
+    },
+    {
+      "id": "med_6",
+      "text": "T. Imdur 30 - 1/2 - 1/2 < 8 am\n5 pm",
+      "type": "handwritten",
+      "confidence": 0.88,
+      "region": "center",
+      "notes": "Bracket indicates times for split dosage."
+    },
+    {
+      "id": "med_7",
+      "text": "T. Gemer 1mg - 1 daily - 8 am {{UNDERLINE}}",
+      "type": "handwritten",
+      "confidence": 0.90,
+      "region": "center"
+    },
+    {
+      "id": "med_8",
+      "text": "T. Rivotril 0.5mg - 1 daily - 8 pm {{UNDERLINE}}",
+      "type": "handwritten",
+      "confidence": 0.92,
+      "region": "center"
+    },
+    {
+      "id": "advice_left",
+      "text": "Adv\nECG",
+      "type": "handwritten",
+      "confidence": 0.90,
+      "region": "bottom_left"
+    },
+    {
+      "id": "advice_center",
+      "text": "Cont x 2 months {{UNDERLINE}}",
+      "type": "handwritten",
+      "confidence": 0.85,
+      "region": "bottom_center",
+      "notes": "'2' appears overwritten or corrected."
+    },
+    {
+      "id": "labs_bottom",
+      "text": "- Sugar < F\nPP\n{{CIRCLED}} P lipid pr",
+      "type": "handwritten",
+      "confidence": 0.80,
+      "region": "bottom_left_corner"
+    }
+  ],
+  "overall_metrics": {
+    "average_confidence": 0.88,
+    "readability_score": 0.8
+  }
+}

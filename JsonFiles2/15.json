@@ -1,0 +1,107 @@
+{
+  "image_metadata": {
+    "width": 966,
+    "height": 866
+  },
+  "ocr_segments": [
+    {
+      "id": "header_history",
+      "text": "History and complaints:",
+      "type": "printed",
+      "confidence": 0.99,
+      "region": "top_left"
+    },
+    {
+      "id": "history_note_1",
+      "text": "-> Osteoporosis - -3.2 (L-S Spine)",
+      "type": "handwritten",
+      "confidence": 0.85,
+      "region": "top_center",
+      "notes": "-3.2 likely refers to T-score. L-S Spine = Lumbar-Sacral Spine."
+    },
+    {
+      "id": "history_note_2",
+      "text": "c¯ OA Knees",
+      "type": "handwritten",
+      "confidence": 0.90,
+      "region": "top_center",
+      "notes": "c¯ is medical shorthand for 'with'. OA = Osteoarthritis."
+    },
+    {
+      "id": "rx_header",
+      "text": "Adv",
+      "type": "handwritten",
+      "confidence": 0.95,
+      "region": "top_center",
+      "notes": "Short for Advice"
+    },
+    {
+      "id": "rx_1",
+      "text": "1) Inj ARACHITOL\n6 lac I/M weekly x {{CIRCLED}} 4",
+      "type": "handwritten",
+      "confidence": 0.90,
+      "region": "body_center",
+      "notes": "ARACHITOL in block caps. 6 lac dosage. I/M = Intramuscular. '4' is circled."
+    },
+    {
+      "id": "rx_2",
+      "text": "2) Inj. NERVIDAZ 2500 / M weekly x {{CIRCLED}} 4",
+      "type": "handwritten",
+      "confidence": 0.88,
+      "region": "body_center",
+      "notes": "/ M likely shorthand for I/M (Intramuscular) based on context of 'Inj'."
+    },
+    {
+      "id": "rx_3",
+      "text": "3) Tab SUPRACAL-OS\n1 BD 0 / 0",
+      "type": "handwritten",
+      "confidence": 0.85,
+      "region": "body_center",
+      "notes": "Dosage '1 BD' (Twice daily) is clear. Trailing marks '0 / 0' are messy/ambiguous."
+    },
+    {
+      "id": "rx_4",
+      "text": "4.) Tab - HAPID\n1 MD 0 / 0",
+      "type": "handwritten",
+      "confidence": 0.75,
+      "region": "body_center",
+      "notes": "Drug name 'HAPID' is verbatim read, though unusual. Dosage '1 MD' is ambiguous, possibly '1 OD' or '1 M(orning) D(aily)'."
+    },
+    {
+      "id": "rx_5",
+      "text": "5) Tab Atez\n1 OD 0",
+      "type": "handwritten",
+      "confidence": 0.80,
+      "region": "body_center",
+      "notes": "'Atez' is cursive. '1 OD' (Once Daily)."
+    },
+    {
+      "id": "rx_6",
+      "text": "6). Tab CARTIGEN FORTE\n1 BD %",
+      "type": "handwritten",
+      "confidence": 0.92,
+      "region": "body_center",
+      "notes": "Drug name in block caps. Dosage '1 BD'."
+    },
+    {
+      "id": "rx_grouping",
+      "text": "FOR LIFE",
+      "type": "handwritten",
+      "confidence": 0.95,
+      "region": "body_right",
+      "notes": "Vertical bracket groups items 3, 4, 5, 6."
+    },
+    {
+      "id": "footer_note",
+      "text": "{{CIRCLED}} OCT -> Cap Uprise D3 / Gen -\n60k weekly",
+      "type": "handwritten",
+      "confidence": 0.85,
+      "region": "bottom_center",
+      "notes": "'OCT' is circled. '60k' refers to 60,000 IU dosage."
+    }
+  ],
+  "overall_metrics": {
+    "average_confidence": 0.87,
+    "readability_score": 0.75
+  }
+}

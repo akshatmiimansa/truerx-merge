@@ -1,0 +1,65 @@
+{
+  "image_metadata": {
+    "width": 1000,
+    "height": 792
+  },
+  "ocr_segments": [
+    {
+      "label": "Allergies",
+      "text_content": "",
+      "confidence": 1.0
+    },
+    {
+      "label": "History and complaints",
+      "text_content": "Symptoms:\nFever (1 day)",
+      "confidence": 1.0
+    },
+    {
+      "label": "Examination",
+      "text_content": "Findings:\nChest: Conducted sounds\nChest- crackles on right side.\nAbdomen soft\nThroat Congested",
+      "confidence": 1.0
+    },
+    {
+      "label": "Notes",
+      "text_content": "Case of Brain stem glioma. Being followed up by neurosurgery department",
+      "confidence": 1.0
+    },
+    {
+      "label": "Provisional/Final Diagnosis",
+      "text_content": "Diagnosis:\nFever (Inv)\nAcute Respiratory Tract Infection",
+      "confidence": 1.0
+    },
+    {
+      "label": "Medicines",
+      "text_content": "1. Suspension PARACETAMOL(240 MG) (Crocin DS):\n5 ml - SoS\ncan be given 6 hrly\n2. Suspension MEFENAMIC ACID(100 MG) (Meftal P):\n4 ml - SoS\ncan be given one hr after crocin if required\n3. Syrup FEXOFENADINE(30 MG) (Allegra):\n5 ml - 2 times a day X 5 days (O--O)\n4. Syrup AMBROXOL HYDROCHLORIDE(30 MG) + GUAIPHENESIN(50 MG) + TERBUTALINE SULPHATE(1.25 MG)+ MENTHOL (0.5MG) (Ambrolite S):\n5 ml - 2 times a day X 5 days (O--O)\n5. Drop OXYMETAZOLINE(0.25 MG) (Nasivion Paed Nasal):\n2 drops - SoS",
+      "confidence": 1.0
+    },
+    {
+      "label": "Investigations",
+      "text_content": "XRay Chest - PA view\nXRay Neck for adenoids",
+      "confidence": 0.82,
+      "details": {
+        "printed": "XRay Chest - \nXRay Neck ",
+        "handwritten": "PA view\nfor adenoids"
+      }
+    },
+    {
+      "label": "Instructions",
+      "text_content": "* Temperature charting 6 hrly\n* Plenty of fluids\n* In case fever persists > 72 hr then investigate.",
+      "confidence": 0.88,
+      "details": {
+        "printed": "* Temperature charting 6 hrly\n* Plenty of fluids\n* In case fever then investigate.",
+        "handwritten_insertion": "persists > 72 hr"
+      }
+    },
+    {
+      "label": "Follow up",
+      "text_content": "Date:\nTime:",
+      "confidence": 1.0
+    }
+  ],
+  "overall_metrics": {
+    "average_confidence": 0.96,
+    "readability_score": 0.95
+  }
+}

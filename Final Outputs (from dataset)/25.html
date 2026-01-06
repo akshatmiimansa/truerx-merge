@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+  body { font-family: monospace; background-color: #f5f5f5; padding: 20px; }
+  .doc-container { background: white; padding: 30px; border: 1px solid #ccc; max-width: 600px; box-shadow: 2px 2px 5px rgba(0,0,0,0.1); }
+  .line { margin-bottom: 5px; white-space: pre-wrap; }
+  .high-conf { color: #008000; } /* Green >= 85 */
+  .med-conf { color: #d4a017; } /* Yellow 70-84 */
+  .low-conf { color: #cc0000; } /* Red < 70 */
+  .printed { font-weight: bold; font-family: sans-serif; }
+  .handwritten { font-family: 'Courier New', courier; font-style: italic; }
+  .right-side { float: right; border-left: 1px solid #ccc; padding-left: 10px; color: #555; font-size: 0.9em; }
+  hr { border: 0; border-top: 1px dashed #999; margin: 15px 0; }
+</style>
+</head>
+<body>
+
+<div class="doc-container">
+
+  <div class="line printed center high-conf">WALTON PHYSICIANS SUPPLY CO.</div>
+  <div class="line printed center high-conf">PRESCRIPTION DEPARTMENT</div>
+  
+  <div class="line" style="display: flex; justify-content: space-between;">
+      <span class="printed high-conf">240 EAST STATE STREET</span>
+      <span class="printed high-conf">COLUMBUS, OHIO</span>
+  </div>
+
+  <hr>
+
+  <div class="line">
+    <span class="printed">For</span> 
+    <span class="handwritten high-conf">L. E. Stegner</span>
+  </div>
+
+  <div class="line">
+     <span class="printed high-conf">Rx</span> <span class="printed">Address</span> 
+     <span class="handwritten high-conf">Alum Creek Drive</span>
+     <span class="printed">Date</span>
+     <span class="handwritten high-conf">10/5/25</span>
+  </div>
+
+  <br>
+
+  <div style="position: relative;">
+      
+      <div class="right-side handwritten high-conf">
+        1247<br>
+        10-5-25<br>
+        1.00
+      </div>
+
+      <div class="line handwritten high-conf">Pulv. Opii gr XXIV</div>
+      <div class="line handwritten med-conf">Ex Belladonnae gr VI</div>
+      <div class="line handwritten med-conf">Ichthiolis <span class="med-conf">Z i</span></div> 
+      <div class="line handwritten med-conf">Ol. Theobrom q.s. ad.</div>
+      <div class="line handwritten high-conf">M et ft. Suppositoria No XXIV</div>
+  </div>
+
+  <br>
+
+  <div class="line">
+    <span class="handwritten high-conf">Sig: - One as directed morning</span>
+  </div>
+  <div class="line">
+    <span class="handwritten high-conf">and evening</span>
+    <span class="handwritten low-conf" style="float: right;">{{SIGNATURE}} M.R. T[unclear]</span>
+  </div>
+  <div class="line" style="text-align: right;">
+      <span class="printed high-conf">M. D.</span>
+  </div>
+
+  <br>
+
+  <div class="line">
+    <span class="printed high-conf">REG. NO.</span> <span class="handwritten high-conf">84</span>
+    <span style="float:right;">
+        <span class="handwritten high-conf">612 E Main</span><br>
+        <span class="handwritten med-conf">Cols O</span>
+        <span class="printed high-conf">ADDRESS</span>
+    </span>
+  </div>
+
+</div>
+
+</body>
+</html>

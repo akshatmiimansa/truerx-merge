@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+  body { font-family: 'Courier New', monospace; line-height: 1.5; background-color: #f0f0f5; padding: 20px; }
+  .ocr-document { background-color: white; padding: 30px; border: 1px solid #ccc; max-width: 700px; box-shadow: 0 4px 8px rgba(0,0,0,0.1); }
+  .header-block { text-align: center; margin-bottom: 20px; font-size: 0.8em; border-bottom: 2px solid #333; padding-bottom: 10px; }
+  .line { margin-bottom: 15px; display: flex; flex-wrap: wrap; align-items: baseline; }
+  .word { margin-right: 8px; font-size: 1.1em; }
+  .high-conf { color: green; font-weight: bold; } /* >= 85 */
+  .med-conf { color: #d4a017; } /* 70-84 */
+  .low-conf { color: red; } /* < 70 */
+  .redacted { background-color: #ccc; color: #333; padding: 0 5px; font-style: italic; }
+  .signature-area { margin-top: 30px; text-align: right; }
+  .signature-script { font-family: 'Brush Script MT', cursive; font-size: 1.5em; color: #333; }
+</style>
+</head>
+<body>
+
+<div class="ocr-document">
+
+  <div class="header-block">
+    <div><span class="word high-conf">MANILA</span> <span class="word high-conf">DOCTORS</span> <span class="word high-conf">HOSPITAL</span></div>
+    <div style="font-size: 0.9em; margin-top: 4px;">
+      <span class="word high-conf">Suite</span> <span class="word high-conf">301,</span> <span class="word high-conf">DSMT</span> <span class="word high-conf">MAC,</span> <span class="word high-conf">U.N.</span> <span class="word high-conf">Avenue</span> <span class="word high-conf">Ermita,</span> <span class="word high-conf">Manila</span>
+    </div>
+    <div style="font-size: 0.9em;">
+      <span class="word high-conf">522-47-13;</span> <span class="word high-conf">558-08-88</span> <span class="word high-conf">Loc</span> <span class="word high-conf">4100;</span> <span class="word high-conf">0918.804.0304</span>
+    </div>
+    <div style="font-size: 0.9em;">
+      <span class="word high-conf">rojosonmedclinic@gmail.com;</span> <span class="word high-conf">rjoson2001@yahoo.com</span>
+    </div>
+    <div style="font-size: 0.9em;">
+      <span class="word high-conf">https://sites.google.com/site/rojosonmedicalclinic</span>
+    </div>
+    <br>
+    <div style="text-align: right;">
+      <span class="word high-conf">Date:</span> <span class="word high-conf">_________</span> <span class="word high-conf">20__</span>
+    </div>
+  </div>
+
+  <div class="line">
+    <span class="word high-conf">-this</span>
+    <span class="word high-conf">is</span>
+    <span class="word high-conf">to</span>
+    <span class="word high-conf">Certify</span>
+  </div>
+
+  <div class="line">
+    <span class="word high-conf">that</span>
+    <span class="word high-conf redacted">{{REDACTED}}</span>
+    <span class="word high-conf redacted">{{REDACTED}}</span>
+  </div>
+
+  <div class="line">
+    <span class="word high-conf">26</span>
+    <span class="word high-conf">y/o</span>
+    <span class="word high-conf">with</span>
+    <span class="word med-conf">address</span>
+    <span class="word high-conf">at</span>
+  </div>
+
+  <div class="line">
+    <span class="word med-conf">Tondo</span>
+    <span class="word med-conf">Mla</span>
+    <span class="word high-conf">has</span>
+    <span class="word med-conf">consulted</span>
+  </div>
+
+  <div class="line">
+    <span class="word low-conf">Cardiologist</span>
+    <span class="word high-conf">on</span>
+    <span class="word high-conf">10/6/20</span>
+  </div>
+
+  <div class="line">
+    <span class="word high-conf">Remarks:</span>
+    <span class="word med-conf">bed</span>
+    <span class="word med-conf">rest</span>
+    <span class="word high-conf">for</span>
+    <span class="word high-conf">2</span>
+  </div>
+
+  <div class="line">
+    <span class="word med-conf">days</span>
+    <span class="word med-conf">while</span>
+    <span class="word med-conf">waiting</span>
+  </div>
+
+  <div class="line">
+    <span class="word low-conf">for</span>
+    <span class="word med-conf">all</span>
+    <span class="word med-conf">lab.</span>
+    <span class="word med-conf">results</span>
+  </div>
+
+  <div class="line">
+    <span class="word med-conf">fit</span>
+    <span class="word high-conf">to</span>
+    <span class="word med-conf">work</span>
+    <span class="word med-conf">tom.</span>
+    <span class="word high-conf">Oct.</span>
+    <span class="word high-conf">7,</span>
+    <span class="word high-conf">20</span>
+  </div>
+
+  <div class="signature-area">
+    <div style="margin-right: 20px;">
+        <span class="word low-conf signature-script">{{SIGNATURE}}</span>
+    </div>
+    <div>
+      <span class="word high-conf">Lic</span>
+      <span class="word high-conf">No</span>
+      <span class="word high-conf redacted">{{REDACTED}}</span>
+      <span class="word high-conf">M.D.</span>
+    </div>
+  </div>
+
+</div>
+
+</body>
+</html>

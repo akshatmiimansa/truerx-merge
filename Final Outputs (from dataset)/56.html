@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <style>
+        body { font-family: 'Courier New', monospace; background-color: #f9f9f9; padding: 20px; color: #333; }
+        .doc-container { background: white; padding: 30px; border: 1px solid #ddd; max-width: 800px; margin: auto; box-shadow: 0 2px 5px rgba(0,0,0,0.1); }
+        .row { display: flex; justify-content: space-between; margin-bottom: 10px; align-items: baseline; flex-wrap: wrap; }
+        .center { text-align: center; width: 100%; display: block; }
+        .bold { font-weight: bold; }
+        .handwritten { font-family: 'Segoe Print', 'Bradley Hand', cursive; }
+        
+        /* Confidence Colors */
+        .conf-high { color: #008000; } /* >= 85 */
+        .conf-med { color: #b58900; }  /* 70-84 */
+        .conf-low { color: #d32f2f; }  /* < 70 */
+
+        .annotation { font-size: 0.75em; color: #777; font-style: italic; }
+        .underline { border-bottom: 1px solid #000; padding-bottom: 2px; }
+        .box { border: 1px solid #000; width: 15px; height: 15px; display: inline-block; vertical-align: middle; margin-left: 5px; }
+    </style>
+</head>
+<body>
+
+<div class="doc-container">
+
+    <div class="row">
+        <span class="center bold conf-high" style="font-size: 1.2em;">MEDICAL CENTER HOSPITAL</span>
+    </div>
+    <div class="row" style="font-size: 0.8em;">
+        <span class="conf-high">500 - 600 W 4TH STREET</span>
+        <span class="conf-high">ODESSA, TEXAS</span>
+        <span class="conf-high">Ph 333-7111</span>
+    </div>
+
+    <hr style="border-top: 2px solid #000;">
+
+    <div class="row">
+        <div style="flex: 2;">
+            <span class="conf-high bold">FOR</span> 
+            <span class="handwritten underline conf-med">Vasquez Ramon</span>
+        </div>
+        <div style="flex: 1; text-align: right;">
+            <span class="conf-high bold">AGE</span> 
+            <span class="underline" style="display:inline-block; width: 80px;">&nbsp;</span>
+        </div>
+    </div>
+
+    <div class="row">
+        <div style="flex: 2;">
+            <span class="conf-high bold">ADDRESS</span> 
+            <span class="handwritten underline">
+                <span class="conf-med">1404 W</span> <span class="conf-low">{{MARK_UNCLEAR}}</span>
+            </span>
+        </div>
+        <div style="flex: 1; text-align: right;">
+            <span class="conf-high bold">DATE</span> 
+            <span class="handwritten underline conf-high">6/23/95</span>
+        </div>
+    </div>
+
+    <br>
+
+    <div class="row" style="padding-left: 100px;">
+        <span class="handwritten">
+            <span class="conf-low">Rendil</span> <span class="conf-high">20 mg</span> 
+            <span class="conf-high" style="margin-left: 50px;"># 120 -</span>
+        </span>
+    </div>
+    <div class="row" style="padding-left: 130px;">
+        <span class="handwritten">
+            <span class="conf-high">20 mg</span> <span class="conf-high">P.O.</span> <span class="conf-med">Q6hrs</span>
+        </span>
+    </div>
+
+    <div class="row" style="padding-left: 100px;">
+        <span class="handwritten">
+            <span class="conf-med">Ferrous Sulfate</span> <span class="conf-high">300 mg</span> 
+            <span class="conf-high" style="margin-left: 30px;"># 100</span>
+        </span>
+    </div>
+    <div class="row" style="padding-left: 130px;">
+        <span class="handwritten">
+            <span class="conf-high">300 mg P.O. TID</span> <span class="conf-med">c meals</span>
+        </span>
+    </div>
+
+    <div class="row" style="padding-left: 100px;">
+        <span class="handwritten">
+            <span class="conf-high">Humulin N</span>
+        </span>
+    </div>
+    <div class="row" style="padding-left: 130px;">
+        <span class="handwritten">
+            <span class="conf-high">30 units SQ QAm.</span>
+        </span>
+    </div>
+
+    <br>
+
+    <div style="position: absolute; left: 60px; top: 350px; font-size: 0.8em; line-height: 2em;">
+        <div>
+            <span class="conf-high bold">NO REFILLS</span> <span class="box"></span>
+        </div>
+        <div>
+            <span class="conf-high bold">REFILLS</span>
+        </div>
+        <div>
+            <span class="conf-high bold">LABEL</span> <span class="box"></span>
+        </div>
+    </div>
+
+    <div class="row" style="margin-top: 40px; align-items: flex-end;">
+        <div style="flex: 1; border-top: 1px solid #000; padding-top: 5px;">
+            <span class="conf-high" style="font-size: 0.8em;">PRODUCT SELECTION PERMITTED</span>
+        </div>
+        <div style="flex: 1; text-align: center;">
+            <span class="conf-high bold">D.E.A. #</span>
+        </div>
+        <div style="flex: 1; border-top: 1px solid #000; padding-top: 5px; text-align: right; position: relative;">
+            <div style="position: absolute; top: -30px; right: 10px;">
+                <span class="handwritten conf-med">{{SIGNATURE}} Ram {{MARK_UNCLEAR}}</span>
+            </div>
+            <span class="conf-high" style="font-size: 0.8em;">DISPENSE AS WRITTEN</span>
+        </div>
+    </div>
+
+    <div class="row" style="font-size: 0.6em; color: #555; margin-top: 20px;">
+        <span>730 037 7-80</span>
+        <span>IM 88-270</span>
+    </div>
+
+</div>
+
+</body>
+</html>

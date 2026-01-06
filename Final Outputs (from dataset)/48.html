@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+  body { font-family: 'Courier New', monospace; line-height: 1.5; background-color: #f4f4f4; padding: 20px; }
+  .ocr-container { background-color: white; padding: 20px; border: 1px solid #ccc; max-width: 800px; }
+  .line { margin-bottom: 15px; display: flex; align-items: flex-start; }
+  .word { margin-right: 8px; }
+  .high-conf { color: green; font-weight: bold; } /* >= 85 */
+  .med-conf { color: #d4a017; } /* 70-84 */
+  .low-conf { color: red; } /* < 70 */
+  .symbol { border: 1px solid #333; padding: 0 4px; border-radius: 50%; display: inline-block; width: 1.2em; text-align: center; margin-right: 10px; }
+</style>
+</head>
+<body>
+
+<div class="ocr-container">
+
+  <div class="line">
+    <span class="word high-conf symbol">1</span>
+    <span class="word low-conf">Prednisie</span>
+    <span class="word high-conf">40mg</span>
+    <span class="word high-conf">PO</span>
+    <span class="word high-conf">x</span>
+    <span class="word high-conf">1</span>
+    <span class="word med-conf">stat</span>
+  </div>
+
+  <div class="line">
+    <span class="word high-conf symbol">2</span>
+    <span class="word low-conf">Asthalin</span>
+    <span class="word med-conf">MDI</span>
+    <span class="word low-conf">RID</span>
+  </div>
+
+  <div class="line">
+    <span class="word high-conf symbol">3</span>
+    <span class="word med-conf">Peak</span>
+    <span class="word med-conf">Flow</span>
+    <span class="word high-conf">to</span>
+    <span class="word low-conf">BP</span>
+  </div>
+
+  <div class="line">
+    <span class="word high-conf symbol">4</span>
+    <span class="word high-conf">Neb</span>
+    <span class="word med-conf">q4°</span>
+    <span class="word low-conf">Atrovent</span><span class="word high-conf">/</span><span class="word low-conf">Albuterol</span>
+  </div>
+
+  <div class="line">
+    <span class="word high-conf symbol">5</span>
+    <span class="word med-conf">Keep</span>
+    <span class="word low-conf">sat</span>
+    <span class="word high-conf">></span>
+    <span class="word high-conf">95%</span>
+    <span class="word low-conf">RA</span>
+  </div>
+
+</div>
+
+</body>
+</html>

@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<style>
+  body { font-family: 'Courier New', monospace; background-color: #f5f5f5; padding: 20px; }
+  .doc-container { background: white; padding: 40px; max-width: 800px; margin: auto; border: 1px solid #ccc; box-shadow: 0 4px 6px rgba(0,0,0,0.1); position: relative; }
+  
+  /* Confidence Colors */
+  .conf-high { color: #006400; } /* Green >= 85 */
+  .conf-med { color: #d4ac0d; }  /* Yellow 70-84 */
+  .conf-low { color: #b22222; }  /* Red < 70 */
+  
+  .header-block { font-family: sans-serif; font-size: 0.8em; color: #555; border-bottom: 2px solid #00aeef; padding-bottom: 10px; margin-bottom: 20px; }
+  .logo { font-weight: bold; font-size: 1.2em; color: #00aeef; }
+  
+  .field-row { margin-bottom: 10px; display: flex; flex-wrap: wrap; }
+  .field-label { font-family: sans-serif; font-weight: bold; margin-right: 5px; color: #333; }
+  .handwritten { font-family: 'Segoe Script', 'Brush Script MT', cursive; font-size: 1.1em; }
+  
+  .rx-section { margin-top: 30px; }
+  .rx-symbol { font-size: 1.5em; font-weight: bold; margin-bottom: 10px; display: block; }
+  
+  .med-block { margin-bottom: 20px; padding-left: 20px; }
+  .or-connector { text-align: center; margin: 15px 0; font-weight: bold; font-style: italic; }
+  .arrow { font-size: 1.2em; }
+
+  .overlay-bar { background-color: black; color: white; padding: 10px; text-align: center; font-family: sans-serif; margin-top: 40px; }
+  
+  .scribble { text-decoration: line-through; }
+</style>
+</head>
+<body>
+
+<div class="doc-container">
+
+  <div class="header-block">
+    <div class="logo"><span class="conf-high">HCG</span> The Specialist in Cancer Care</div>
+    <div class="conf-high">HealthCare Global Enterprises Ltd.</div>
+    <div class="conf-high">#44-45/2, 2nd Cross, Raja Ram Mohan Roy Extn. (Off. Lalbagh Double Road)</div>
+    <div class="conf-high">Bangalore - 560 027 Tele: +91 80 4020 6109 Fax: +91 80 2248 5962</div>
+  </div>
+
+  <div class="field-row">
+    <span class="field-label conf-high">Patient Name :</span>
+    <span class="handwritten conf-high">Thimmareddy</span>
+  </div>
+  
+  <div class="field-row" style="justify-content: space-between;">
+    <div>
+      <span class="field-label conf-high">M.R.D. No.:</span>
+    </div>
+    <div>
+      <span class="field-label conf-high">Corporate Company Name :</span>
+    </div>
+  </div>
+
+  <div class="field-row" style="justify-content: space-between;">
+    <div>
+      <span class="field-label conf-high">Consultant Name :</span>
+      <span class="handwritten conf-med">Dr Ganesan</span>
+    </div>
+    <div>
+      <span class="field-label conf-high">Ward :</span>
+    </div>
+  </div>
+
+  <hr style="border-top: 1px solid #ccc;">
+
+  <div class="rx-section">
+    <span class="rx-symbol conf-high">Rx</span>
+
+    <div class="med-block handwritten">
+      <span class="conf-high">Inj. LIPOSOMAL AMPHOTERICIN B</span><br>
+      <div style="margin-left: 80px;">
+        <span class="conf-high">350 mg x daily x</span><br>
+        <span class="conf-high">4 wks.</span>
+      </div>
+    </div>
+
+    <div class="or-connector handwritten conf-high">OR.</div>
+
+    <div class="med-block handwritten">
+      <span class="conf-high">- Inj AMPHOTERICIN - B.</span><br>
+      <div style="margin-left: 80px;">
+        <span class="conf-low">70 {{MARK_UNCLEAR}}</span> <span class="conf-high">mg x daily</span><br>
+        <span class="conf-high">x 4 wks</span>
+      </div>
+    </div>
+
+    <div class="or-connector handwritten conf-high" style="text-align: left; margin-left: 40px;">- OR.</div>
+
+    <div class="med-block handwritten">
+      <span class="conf-high">Inj. ISAVUCONAZOLE</span><br>
+      <div style="margin-left: 80px;">
+        <span class="conf-high">200 mg I/V 1-1-1</span><br>
+        <span class="conf-high">x 2 weeks</span>
+      </div>
+    </div>
+
+    <div class="med-block handwritten">
+      <span class="conf-high">or capsule ISAVUCONAZOLE</span><br>
+      <span class="arrow conf-high" style="margin-left: 50px;">↓</span><br>
+      <div style="margin-left: 80px;">
+        <span class="conf-high">200 mg 1-0-1</span><br>
+        <span class="conf-high">x 2 days</span>
+      </div>
+    </div>
+
+  </div>
+
+  <div style="margin-top: 50px; font-family: sans-serif; font-size: 0.8em; color: #777;">
+    <div class="conf-high">Name of the Doctor :</div><br>
+    <div class="conf-high">Signature of the Doctor :</div>
+  </div>
+
+  <div class="overlay-bar">
+    <span class="conf-high">Need above medicine please help me if you<br>know any way...</span>
+  </div>
+
+</div>
+
+</body>
+</html>

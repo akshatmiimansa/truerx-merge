@@ -1,0 +1,81 @@
+{
+  "image_metadata": {
+    "width": 1200,
+    "height": 418
+  },
+  "ocr_segments": [
+    {
+      "id": "header_date",
+      "text": "DATE",
+      "type": "printed",
+      "confidence": 0.99,
+      "region": "header_col_1"
+    },
+    {
+      "id": "header_summary",
+      "text": "CLINICAL SUMMARY & DIAGNOSIS",
+      "type": "printed",
+      "confidence": 0.99,
+      "region": "header_col_2"
+    },
+    {
+      "id": "header_treatment",
+      "text": "TREATMENT",
+      "type": "printed",
+      "confidence": 0.99,
+      "region": "header_col_3"
+    },
+    {
+      "id": "row1_date",
+      "text": "16/4/14",
+      "type": "handwritten",
+      "confidence": 0.95,
+      "region": "row_1_col_1",
+      "notes": "First digit '1' is close to the left edge but visible."
+    },
+    {
+      "id": "row1_summary",
+      "text": "S/B S.Reg / ENT",
+      "type": "handwritten",
+      "confidence": 0.75,
+      "region": "row_1_col_2",
+      "notes": "'S/B' (Seen By) is clear. 'S.Reg' (Senior Registrar?) is cursive and slightly ambiguous. '/ ENT' is clear."
+    },
+    {
+      "id": "row1_treatment",
+      "text": "P/S",
+      "type": "handwritten",
+      "confidence": 0.70,
+      "region": "row_1_col_3",
+      "notes": "First letter has a loop (P or R) and a top bar (F or T). 'P/S' is a plausible reading."
+    },
+    {
+      "id": "row2_summary",
+      "text": "Lt ear wax",
+      "type": "handwritten",
+      "confidence": 0.90,
+      "region": "row_2_col_2",
+      "notes": "'Lt' = Left."
+    },
+    {
+      "id": "row3_summary",
+      "text": "-> removed",
+      "type": "handwritten",
+      "confidence": 0.88,
+      "region": "row_3_col_2",
+      "notes": "Arrow symbol '->' followed by 'removed'."
+    },
+    {
+      "id": "row4_summary",
+      "text": "BTM (N)",
+      "type": "handwritten",
+      "confidence": 0.65,
+      "region": "row_4_col_2",
+      "notes": "'BTM' (Bilateral Tympanic Membrane) is fairly clear. The final mark looks like an 'N' (Normal) possibly circled or a signature 'DN'."
+    }
+  ],
+  "overall_metrics": {
+    "average_confidence": 0.85,
+    "readability_score": 0.8
+  }
+}

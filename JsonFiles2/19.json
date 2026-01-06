@@ -1,0 +1,92 @@
+{
+  "image_metadata": {
+    "width": 1024,
+    "height": 786
+  },
+  "ocr_segments": [
+    {
+      "id": "complaint_1",
+      "text": "Sore thrt",
+      "type": "handwritten",
+      "confidence": 0.85,
+      "region": "top_left",
+      "notes": "Abbreviation for 'Sore throat'"
+    },
+    {
+      "id": "complaint_2",
+      "text": "Cgh w exp",
+      "type": "handwritten",
+      "confidence": 0.75,
+      "region": "top_left",
+      "notes": "Likely 'Cough with expectoration'. 'Cgh' visually resembles 'Cyh'."
+    },
+    {
+      "id": "duration",
+      "text": "/ 3 days",
+      "type": "handwritten",
+      "confidence": 0.90,
+      "region": "top_center",
+      "notes": "Separated by a large slash"
+    },
+    {
+      "id": "rx_1",
+      "text": "— Betadin Melt gyle",
+      "type": "handwritten",
+      "confidence": 0.65,
+      "region": "body_center",
+      "notes": "'Melt' is ambiguous, possibly 'Mouth'. 'gyle' is likely 'gargle'."
+    },
+    {
+      "id": "rx_2",
+      "text": "— T. Acedel plus 1-1 / sos x 3 dy",
+      "type": "handwritten",
+      "confidence": 0.78,
+      "region": "body_center",
+      "notes": "'1-1/sos' indicates dosage frequency. 'dy' = days."
+    },
+    {
+      "id": "rx_3",
+      "text": "— T. Montair LC 0-0-1 x 5 dy",
+      "type": "handwritten",
+      "confidence": 0.75,
+      "region": "body_center",
+      "notes": "'0-0-1' dosage pattern is scrawled."
+    },
+    {
+      "id": "rx_4",
+      "text": "— T. Augmentin 625mg x 5 dy",
+      "type": "handwritten",
+      "confidence": 0.85,
+      "region": "body_center",
+      "notes": "Dosage '1-0-1' appears faintly below '625mg'."
+    },
+    {
+      "id": "rx_4_dosage_mark",
+      "text": "1-0-1",
+      "type": "handwritten",
+      "confidence": 0.60,
+      "region": "body_center",
+      "notes": "Small scrawl below Augmentin line."
+    },
+    {
+      "id": "rx_5",
+      "text": "— T Sporlac Sach 1-1 x 5 dy",
+      "type": "handwritten",
+      "confidence": 0.70,
+      "region": "body_center",
+      "notes": "'Sach' refers to Sachet. First char looks like 'T' or 'F' or dash."
+    },
+    {
+      "id": "advice_footer",
+      "text": "Adv for Throat Swab for culture / sens",
+      "type": "handwritten",
+      "confidence": 0.80,
+      "region": "bottom_center",
+      "notes": "'sens' likely Sensitivity, last letter ambiguous."
+    }
+  ],
+  "overall_metrics": {
+    "average_confidence": 0.76,
+    "readability_score": 0.65
+  }
+}

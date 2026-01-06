@@ -1,0 +1,98 @@
+{
+  "image_metadata": {
+    "width": 1024,
+    "height": 1024
+  },
+  "ocr_segments": [
+    {
+      "id": "complaints_1",
+      "text": "Thrt Pain 2 day",
+      "type": "handwritten",
+      "confidence": 0.85,
+      "region": "top_left",
+      "notes": "'Thrt' is likely abbreviation for Throat"
+    },
+    {
+      "id": "complaints_2",
+      "text": "fever",
+      "type": "handwritten",
+      "confidence": 0.90,
+      "region": "top_left"
+    },
+    {
+      "id": "complaints_3",
+      "text": "Cold - blocked nu",
+      "type": "handwritten",
+      "confidence": 0.75,
+      "region": "top_left",
+      "notes": "'nu' is likely an incomplete or abbreviated 'nose' based on context 'blocked', but visibly reads as 'nu' or 'na'."
+    },
+    {
+      "id": "complaints_4",
+      "text": "Cugh",
+      "type": "handwritten",
+      "confidence": 0.70,
+      "region": "top_left",
+      "notes": "Phonetic spelling or scrawl for 'Cough'"
+    },
+    {
+      "id": "rx_1",
+      "text": "— Betadin Melt gyl x 3 days",
+      "type": "handwritten",
+      "confidence": 0.65,
+      "region": "center",
+      "notes": "'Melt' is ambiguous, possibly 'Mouth' or 'Mint'. 'gyl' is likely 'gargle'."
+    },
+    {
+      "id": "rx_2",
+      "text": "— T. Acedel plus 1+1",
+      "type": "handwritten",
+      "confidence": 0.78,
+      "region": "center",
+      "notes": "Last mark '1+1' indicates dosage frequency."
+    },
+    {
+      "id": "rx_3",
+      "text": "— Kofol plus c¯ Steam",
+      "type": "handwritten",
+      "confidence": 0.75,
+      "region": "center",
+      "notes": "'Kofol' inferred from context and 'K' stroke. 'c¯' is medical shorthand for 'cum' (with)."
+    },
+    {
+      "id": "rx_4",
+      "text": "— Ascoril Cl 2ts - 2ts - 2ts",
+      "type": "handwritten",
+      "confidence": 0.72,
+      "region": "center",
+      "notes": "'Cl' is ambiguous. Dosage pattern '2ts - 2ts - 2ts' indicates 3 times a day."
+    },
+    {
+      "id": "rx_5",
+      "text": "— T. Augmentin 625 mg x BD",
+      "type": "handwritten",
+      "confidence": 0.85,
+      "region": "center"
+    },
+    {
+      "id": "rx_6",
+      "text": "— Sporlac Sachet 1-1 x 5 dy",
+      "type": "handwritten",
+      "confidence": 0.82,
+      "region": "center",
+      "notes": "'1-1' likely frequency."
+    },
+    {
+      "id": "rx_7",
+      "text": "Inj Dynapar 1M",
+      "type": "handwritten",
+      "confidence": 0.80,
+      "region": "bottom_center",
+      "notes": "'1M' refers to IM (Intramuscular)."
+    }
+  ],
+  "overall_metrics": {
+    "average_confidence": 0.78,
+    "readability_score": 0.65
+  }
+}

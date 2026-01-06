@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Forensic OCR Output</title>
+    <style>
+        body { font-family: 'Courier New', Courier, monospace; background-color: #f4f4f4; padding: 20px; }
+        .document-container { background-color: white; padding: 40px; border: 1px solid #ccc; max-width: 800px; margin: 0 auto; box-shadow: 0 0 10px rgba(0,0,0,0.1); }
+        .green { color: #008000; font-weight: bold; } /* Confidence >= 0.85 */
+        .yellow { color: #DAA520; font-weight: bold; } /* Confidence 0.70 - 0.84 */
+        .red { color: #B22222; font-weight: bold; } /* Confidence < 0.70 */
+        .header { margin-bottom: 20px; }
+        .sticker { border: 1px dashed #ccc; padding: 10px; margin-bottom: 20px; width: 60%; display: inline-block; vertical-align: top; }
+        .date-section { display: inline-block; vertical-align: top; width: 35%; text-align: right; margin-top: 20px; }
+        .handwritten-body { margin-top: 40px; margin-bottom: 40px; font-size: 1.2em; }
+        .signature-section { text-align: right; margin-top: 40px; }
+        .footer { border-top: 1px solid #eee; padding-top: 10px; font-size: 0.8em; color: #555; margin-top: 50px; }
+        .arrow { font-family: monospace; }
+    </style>
+</head>
+<body>
+
+<div class="document-container">
+
+    <div class="header">
+        <span class="green">Nanavati</span><br>
+        <span class="green">Super Speciality Hospital</span><br>
+        <span class="green">a passion for healing...</span>
+    </div>
+
+    <div class="sticker">
+        <span class="green">IP No: 21/4643</span> &nbsp; <span class="green">UHID : 896539</span><br>
+        <span class="green">Mr. Subhash Kumar Kulshreshtha</span><br>
+        <span class="green">73 Yrs/Male EICU/EICU1</span><br>
+        <span class="green">Dr. Amol Anandrao Patil;ENT</span><br>
+        <span class="green">DOA: 16/05/2021</span>
+    </div>
+
+    <div class="date-section">
+        <span class="green">Date : 16/5/2021</span>
+    </div>
+
+    <div class="handwritten-body">
+        <p>
+            <span class="green">Inj. Liposomal Amphotericin B</span>
+        </p>
+        <p style="margin-left: 40px;">
+            <span class="green">50 mg</span> <span class="green">-></span> <span class="green">6 vials / day</span><br>
+            <span class="green" style="margin-left: 100px;">(300 mg)</span>
+        </p>
+    </div>
+
+    <div class="signature-section">
+        <span class="green">{{SIGNATURE}}</span>
+    </div>
+
+    <div class="footer">
+        <span class="green">Dr. Balabhai Nanavati Hospital, S.V. Road, Vile Parle (W),</span><br>
+        <span class="green">Mumbai 400 056. Tel: +91 22 26267500. www.nanavatihospital.org</span><br>
+        <span class="green">Managed by Radiant Life Care</span>
+    </div>
+
+</div>
+
+</body>
+</html>

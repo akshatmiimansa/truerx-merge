@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <style>
+        body { font-family: 'Courier New', monospace; background-color: #f5f5f5; padding: 20px; line-height: 1.5; }
+        .ocr-doc { background-color: white; padding: 40px; border: 1px solid #ccc; max-width: 800px; margin: 0 auto; box-shadow: 0 0 10px rgba(0,0,0,0.1); }
+        .conf-high { color: #008000; } /* >= 85% */
+        .conf-med { color: #d4a017; } /* 70-84% */
+        .conf-low { color: #cc0000; } /* < 70% */
+        .header { margin-bottom: 20px; border-bottom: 1px solid #eee; padding-bottom: 10px; }
+        .split-container { display: flex; justify-content: space-between; margin-bottom: 20px; }
+        .col { width: 48%; }
+        .meds { margin-top: 30px; border-top: 1px dashed #ccc; padding-top: 20px; }
+        .signature { margin-top: 40px; text-align: right; }
+        .underline { text-decoration: underline; }
+        .meta { color: #666; font-size: 0.8em; margin-top: 20px; border-top: 1px solid #eee; padding-top: 10px; }
+    </style>
+</head>
+<body>
+
+<div class="ocr-doc">
+    
+    <div class="header">
+        <div class="conf-high">Dr. Sudip Roy</div>
+        <div class="conf-high">MBBS(Cal), M.S.(Cal), FRCS(UK)</div>
+        <div class="conf-high">Senior Consultant, General & Laparoscopic Surgery</div>
+        <div class="conf-high">Breast & Colorectal Surgeon</div>
+        <div style="text-align: right; margin-top: -60px;">
+            <span class="conf-high">22/4/22</span>
+        </div>
+    </div>
+
+    <div style="margin-bottom: 20px;">
+        <span class="conf-high underline">K/C/O Functional Dyspepsia.</span>
+    </div>
+
+    <div class="split-container">
+        <div class="col">
+            <div class="conf-high">Persistent symptoms</div>
+            <div class="conf-med">c/o ? Paresthesias </div>
+            <div class="conf-high">Burning sensation</div>
+            <div class="conf-high underline">in the Back.</div>
+        </div>
+
+        <div class="col">
+            <div class="conf-high">DM &#8853;</div> <div class="conf-high">HTN &#8854;</div> <div class="conf-high">Alcohol - Reformed</div>
+            <div class="conf-high">Tobacco - Reformed.</div>
+            <div class="conf-high">Cardiac evaluation - not done</div>
+        </div>
+    </div>
+
+    <div class="meds">
+        <div class="split-container">
+            <div class="col">
+                <div class="conf-high">Rx</div>
+                <div class="conf-high">&rarr; Neurology Consultation</div>
+                <div class="conf-high">&rarr; Glycemic Control</div>
+            </div>
+            <div class="col">
+                </div>
+        </div>
+
+        <div style="margin-top: 20px;">
+            <div class="conf-high">Rx</div>
+            <div style="display: flex; align-items: center;">
+                <div>
+                    <div class="conf-high">1. T. SOMPRAZ 40mg 1-0-0 BF</div>
+                    <div class="conf-med">2. T. NORMAXIN - RT 0-0-1 RF</div>
+                </div>
+                <div class="conf-high" style="font-size: 3em; font-weight: lighter; margin-left: 10px;">}</div>
+                <div class="conf-high" style="margin-left: 10px;">x 1 month.</div>
+            </div>
+        </div>
+    </div>
+
+    <div class="signature">
+        <div class="conf-high">for.</div>
+        <div class="conf-high">{{SIGNATURE}} Dr Goutham</div>
+    </div>
+
+    <div class="meta">
+        Forensic OCR Extraction | Avg Confidence: 90% | Source: 8.jpg
+    </div>
+
+</div>
+
+</body>
+</html>

@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+  body { font-family: 'Courier New', monospace; line-height: 1.5; padding: 20px; background-color: #eee; }
+  .prescription-pad { background-color: #fff; padding: 20px; border: 1px solid #999; max-width: 650px; margin: auto; box-shadow: 3px 3px 15px rgba(0,0,0,0.2); position: relative; }
+  .header-box { border: 2px solid #3366cc; padding: 5px; margin-bottom: 10px; border-radius: 5px; }
+  .row { display: flex; justify-content: space-between; align-items: flex-start; }
+  .col { flex: 1; }
+  .segment { margin-bottom: 10px; white-space: pre-wrap; }
+  .handwritten { font-family: 'Brush Script MT', 'Comic Sans MS', cursive; font-size: 1.2em; color: #000080; }
+  .confidence-high { color: #008000; font-weight: bold; } /* >= 0.85 */
+  .confidence-med { color: #d4a017; font-weight: bold; } /* 0.70 - 0.84 */
+  .confidence-low { color: #ff0000; font-weight: bold; } /* < 0.70 */
+  .underline { text-decoration: underline; }
+  .circled { border: 2px solid blue; border-radius: 50%; padding: 0 5px; display: inline-block; }
+  .hindi { font-family: sans-serif; }
+</style>
+</head>
+<body>
+
+<div class="prescription-pad">
+
+  <div class="row">
+    <div class="col header-box" style="margin-right: 10px;">
+      <span class="confidence-high hindi">द्र शेखर जैन</span><br>
+      <span class="confidence-high">M.B.B.S., M.D. (PAED)</span><br>
+      <span class="confidence-high" style="font-size: 0.8em;">Member: IAP, MPS, IMA, AMA</span><br>
+      <span class="confidence-high" style="font-size: 0.8em;">(RMC) 10434/16105</span>
+    </div>
+    <div class="col header-box">
+      <span class="confidence-high hindi">समय : प्रातः 9.00 से 2 बजे तक, सायं 6.30 से 8.30 बजे तक</span>
+    </div>
+  </div>
+
+  <div class="segment row">
+    <div style="width: 70%;">
+      <span class="confidence-high">Name........ </span><span class="confidence-med handwritten">Keviy</span><span class="confidence-high"> ................... Age.... </span><span class="confidence-low handwritten">200</span><br>
+      <span class="confidence-high">Wt................. </span><span class="confidence-high handwritten">3.1 k</span>
+    </div>
+    <div style="width: 30%; text-align: right;">
+      <span class="confidence-med handwritten hindi">ता 15/10 से 17/10 तक</span><br>
+      <span class="confidence-low handwritten">04_</span>
+    </div>
+  </div>
+
+  <hr style="border-top: 2px solid #3366cc; margin: 15px 0;">
+
+  <div style="position: relative;">
+    
+    <div style="position: absolute; left: -10px; top: 100px; transform: rotate(-90deg); transform-origin: top left;" class="handwritten confidence-low">
+      no 3 g
+    </div>
+
+    <div class="segment handwritten">
+      <span class="confidence-med">4 <span class="circled">1</span> inj <span class="underline">Croxim</span> 1/2 - 1/2 <span class="circled">1</span></span>
+    </div>
+
+    <div class="segment handwritten">
+      <span class="confidence-low">Syp <span class="underline">Cleaf</span> 1/3 - 1/3 - 1/3 <span class="circled">6</span></span><br>
+      <span class="confidence-low" style="margin-left: 50px;">(T-sue)</span>
+    </div>
+
+    <div class="segment handwritten">
+      <span class="confidence-low"><span class="circled">O</span> <span class="underline">Ocemfl</span> g 7 - 7 - 7 <span class="circled">C</span></span>
+    </div>
+
+    <div class="segment handwritten">
+      <span class="confidence-med"><span class="circled">O</span> <span class="underline">Ascor</span> dp 6 - 6 - 6 <span class="circled">1</span></span>
+    </div>
+
+    <div class="segment handwritten">
+      <span class="confidence-med">S/P <span class="underline">Polymal</span> dp 10 - 10 - 10 <span class="circled">1</span></span>
+    </div>
+
+    <div class="segment handwritten">
+      <span class="confidence-low">Naz... <span class="circled">1</span></span><br>
+      <span class="confidence-low" style="float: right;">L</span>
+    </div>
+
+  </div>
+
+</div>
+
+</body>
+</html>

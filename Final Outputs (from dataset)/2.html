@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <style>
+        body { font-family: 'Courier New', monospace; background: #f4f4f4; padding: 20px; }
+        .paper { background: white; padding: 30px; border: 1px solid #ccc; max-width: 800px; margin: auto; box-shadow: 2px 2px 10px rgba(0,0,0,0.1); }
+        .row { display: flex; justify-content: space-between; margin-bottom: 15px; }
+        .col { flex: 1; }
+        .right-align { text-align: right; }
+        .green { color: #008000; font-weight: bold; } /* >= 0.85 */
+        .yellow { color: #D4AC0D; font-weight: bold; } /* 0.70 - 0.84 */
+        .red { color: #C0392B; font-weight: bold; } /* < 0.70 */
+        .handwritten { font-family: 'Segoe Print', 'Comic Sans MS', sans-serif; font-style: italic; }
+        .dosage-line { letter-spacing: 2px; }
+        .bracket-group { display: flex; align-items: center; }
+        .bracket { font-size: 100px; font-weight: lighter; color: #555; margin-left: 10px; line-height: 0; }
+        .med-list { width: 85%; }
+    </style>
+</head>
+<body>
+
+<div class="paper">
+
+    <div class="row">
+        <div class="col">
+            <div class="green">Dr. R.Keshwani</div>
+            <div class="green" style="font-size: 0.8em;">M.B.B.S., PGDHS (Diabetology)</div>
+            <div class="green">General Physician and Diabetologist</div>
+            <div class="green" style="font-size: 0.9em;">Consultant Diabetologist : Sunshine Hospital,</div>
+            <div class="green" style="font-size: 0.9em;">Pace Hospital, Dr. Agarwal's Eye Hospital,</div>
+            <div class="green" style="font-size: 0.9em;">Secunderabad Womens Hospital.</div>
+            <div class="green" style="font-size: 0.9em;">Ex. Resident : Care Hospital</div>
+        </div>
+        <div class="col right-align">
+            <div class="green">Mobile No : 98490 36918</div>
+            <div class="green">Clinic : 9700807556</div>
+            <div class="green">E-mail : drkeshwani@gmail.com</div>
+            <div class="green">Timing : 10.00 A.M. TO 2.00 P.M.</div>
+            <div class="green">Evening : 6.00 P.M. TO 9.30 P.M.</div>
+            <div class="green">Sunday : 10.A.M. to 1P.M.</div>
+        </div>
+    </div>
+
+    <div class="row">
+        <div class="col">
+            <span class="green" style="font-size: 1.5em;">&#8478;</span>
+            <span class="green handwritten" style="border-bottom: 2px solid blue; padding-bottom: 2px; margin-left: 10px;">Ms. PRATHNA </span>
+        </div>
+        <div class="col right-align">
+            <span class="green">Date : </span><span class="green handwritten">15.03.17</span>
+        </div>
+    </div>
+
+    <div class="row">
+        <div class="col"></div> <div class="col right-align handwritten">
+            <div class="green">-> Acute GE</div>
+            <div class="yellow">c̅ Dehydration</div>
+        </div>
+    </div>
+
+    <div class="row bracket-group">
+        <div class="med-list">
+            
+            <div class="green handwritten">1. TAB OFLAZEST OZ - (6)</div>
+            <div class="green dosage-line handwritten" style="margin-left: 20px;">1 —————— 1</div>
+            <br>
+
+            <div class="green handwritten">2. TAB AZENAC MR - (6)</div>
+            <div class="green dosage-line handwritten" style="margin-left: 20px;">1 —————— 1</div>
+            <br>
+
+            <div class="green handwritten">3. TAB ANDIAL (5)</div>
+            <div class="yellow dosage-line handwritten" style="margin-left: 20px;">2 — 6hr — 1 — 6hr — 1</div>
+            <br>
+
+            <div class="green handwritten">4. TAB ZOFER <span class="red">4-mg</span> - (6)</div>
+            <div class="green dosage-line handwritten" style="margin-left: 20px;">1 —————— 1</div>
+
+        </div>
+        
+        <div>
+            <div class="bracket">}</div>
+        </div>
+        <div class="green handwritten" style="margin-left: 10px;">3 days</div>
+    </div>
+
+    <div class="row">
+        <div class="col"></div>
+        <div class="col right-align">
+            <div class="green handwritten">{{SIGNATURE}}</div>
+        </div>
+    </div>
+
+    <hr>
+    <div class="row">
+        <div class="col" style="text-align: center;">
+            <div class="green">Family Health Centre</div>
+            <div class="green">Secunderabad-500 003. A.P., INDIA</div>
+        </div>
+    </div>
+
+</div>
+
+</body>
+</html>

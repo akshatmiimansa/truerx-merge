@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>NHS Prescription Transcription</title>
+    <style>
+        body { font-family: Arial, sans-serif; background-color: #f0f0f0; padding: 20px; }
+        .rx-form { 
+            background-color: #e0f2f1; /* Light green tint common for NHS prescriptions */
+            border: 1px solid #ccc; 
+            width: 700px; 
+            margin: 0 auto; 
+            padding: 15px; 
+            position: relative;
+            box-shadow: 2px 2px 10px rgba(0,0,0,0.1);
+            color: #004d40;
+        }
+        
+        /* Layout Grid */
+        .header-grid { display: flex; border-bottom: 2px solid #00695c; }
+        .col-stamp { width: 30%; font-size: 10px; padding: 5px; border-right: 1px solid #ccc; }
+        .col-age { width: 15%; padding: 5px; border-right: 1px solid #ccc; font-size: 10px; }
+        .col-patient { width: 55%; padding: 5px; font-size: 10px; }
+        
+        .treatment-row { display: flex; border-bottom: 1px solid #00695c; font-size: 10px; }
+        .days-box { width: 45%; padding: 5px; border-right: 1px solid #ccc; }
+        .nhs-box { width: 55%; padding: 5px; }
+
+        .body-area { 
+            min-height: 400px; 
+            padding: 20px; 
+            background: repeating-linear-gradient(
+                #e0f2f1,
+                #e0f2f1 29px,
+                #b2dfdb 30px
+            );
+            font-size: 24px;
+            font-family: 'Comic Sans MS', 'Chalkboard SE', sans-serif; /* Artistic/Handwritten look */
+            line-height: 2;
+        }
+
+        .footer-grid { display: flex; border-top: 2px solid #00695c; font-size: 12px; }
+        .sig-box { width: 70%; padding: 5px; border-right: 1px solid #ccc; }
+        .date-box { width: 30%; padding: 5px; }
+
+        .bottom-section { display: flex; border-top: 1px solid #ccc; margin-top: 0; }
+        .dispenser-box { width: 15%; border-right: 1px solid #ccc; padding: 5px; font-size: 9px; }
+        .address-box { width: 65%; padding: 10px; font-size: 18px; font-family: 'Comic Sans MS', sans-serif; }
+        .empty-box { width: 20%; background-color: #b2dfdb; }
+
+        .final-row { display: flex; justify-content: space-between; font-family: monospace; font-size: 12px; margin-top: 5px; padding: 5px; border-top: 1px solid #ccc; }
+        
+        /* Handwritting Style */
+        .handwritten { 
+            color: #0d47a1; /* Blue ink */
+            font-weight: bold;
+            font-family: 'Segoe Print', 'Bradley Hand', cursive; 
+        }
+
+        /* Confidence Classes */
+        .conf-green { color: #2e7d32; }
+        .conf-yellow { color: #f9a825; }
+        .conf-red { color: #c62828; }
+        
+        .label { color: #004d40; font-family: Arial, sans-serif; font-weight: normal; }
+    </style>
+</head>
+<body>
+
+<div class="rx-form">
+    
+    <div class="header-grid">
+        <div class="col-stamp">
+            <span class="label">Pharmacy Stamp</span>
+            <div style="margin-top: 40px; font-style: italic;">Please don't stamp over age box</div>
+        </div>
+        <div class="col-age">
+            <div style="margin-bottom: 5px;">
+                <span class="label">Age</span><br>
+                <span class="handwritten conf-green" style="font-size: 18px;">21 1/2</span>
+            </div>
+            <div>
+                <span class="label">D.o.B</span><br>
+                <span class="handwritten conf-green" style="font-size: 16px;">1990</span>
+            </div>
+        </div>
+        <div class="col-patient">
+            <span class="label">Title, Forename, Surname & Address</span><br>
+            <div class="handwritten conf-green" style="font-size: 14px; line-height: 1.4; margin-top: 5px;">
+                Mrs A DENISOW<br>
+                23 GROSVENOR ROAD<br>
+                JESMOND<br>
+                NEWCASTLE ON TYNE
+            </div>
+        </div>
+    </div>
+
+    <div class="treatment-row">
+        <div class="days-box">
+            <span class="label">Number of days' treatment<br>N.B. Ensure dose is stated</span>
+            <span class="handwritten conf-green" style="font-size: 16px; margin-left: 10px;">28 /</span>
+        </div>
+        <div class="nhs-box">
+            <span class="label">NHS Number:</span>
+            <span class="handwritten conf-green" style="font-size: 16px; margin-left: 10px; letter-spacing: 2px;">010011100</span>
+        </div>
+    </div>
+
+    <div style="font-size: 10px; padding: 5px;">Endorsements</div>
+    <div class="body-area">
+        <div class="handwritten conf-green">
+            WRITE OUT<br>
+            ONE THOUSAND tIMES.<br><br>
+            CAPITALISM IS WONDERFUL
+        </div>
+        <div style="margin-top: 100px; font-size: 20px; color: #333;">L</div>
+    </div>
+
+    <div class="footer-grid">
+        <div class="sig-box">
+            <span class="label">Signature of Prescriber</span><br>
+            <div class="handwritten conf-green" style="font-size: 20px; margin-top: 5px;">Milton Friedman</div>
+        </div>
+        <div class="date-box">
+            <span class="label">Date</span><br>
+            <div class="handwritten conf-green" style="font-size: 18px; margin-top: 5px;">14/11/11</div>
+        </div>
+    </div>
+
+    <div class="bottom-section">
+        <div class="dispenser-box">
+            <span class="label">For dispenser No. of Prescns. on form</span><br>
+            <div style="border: 1px solid black; width: 40px; height: 25px; margin-top: 15px; text-align: center;">
+                <span class="handwritten conf-green" style="font-size: 14px; line-height: 25px;">ONE</span>
+            </div>
+        </div>
+        <div class="address-box">
+            <div class="handwritten conf-green">
+                Adam Smith Institute<br>
+                Edinburgh
+            </div>
+        </div>
+        <div class="empty-box"></div>
+    </div>
+
+    <div class="final-row">
+        <div class="conf-green" style="font-weight: bold; font-size: 16px; color: #003399;">NHS</div>
+        <div class="conf-green">29466162359</div>
+        <div class="conf-green">FP10SS0608</div>
+    </div>
+
+</div>
+
+</body>
+</html>

@@ -1,0 +1,199 @@
+{
+  "image_metadata": {
+    "width": 966,
+    "height": 866
+  },
+  "ocr_segments": [
+    {
+      "id": "header_history_label",
+      "text": "History and complaints:",
+      "type": "printed",
+      "confidence": 0.99,
+      "region": "top_header"
+    },
+    {
+      "id": "history_text",
+      "text": "Multiple Myeloma - III B, DM, HTN, CRF, Hypothyroidism.",
+      "type": "handwritten",
+      "confidence": 0.90,
+      "region": "top_header",
+      "notes": "Medical abbreviations: DM (Diabetes Mellitus), HTN (Hypertension), CRF (Chronic Renal Failure)"
+    },
+    {
+      "id": "history_text_2",
+      "text": "Plasmacytoma left sacral area.",
+      "type": "handwritten",
+      "confidence": 0.90,
+      "region": "top_header"
+    },
+    {
+      "id": "examination_label",
+      "text": "Examination:",
+      "type": "printed",
+      "confidence": 0.99,
+      "region": "top_header"
+    },
+    {
+      "id": "examination_text_1",
+      "text": "Peripheral neuropathy, folliculitis",
+      "type": "handwritten",
+      "confidence": 0.88,
+      "region": "top_header"
+    },
+    {
+      "id": "examination_text_2",
+      "text": "On BTD",
+      "type": "handwritten",
+      "confidence": 0.85,
+      "region": "top_header",
+      "notes": "Context implies BTD regimen (Bortezomib, Thalidomide, Dexamethasone)"
+    },
+    {
+      "id": "mid_left_text_1",
+      "text": "Pt Complains",
+      "type": "handwritten",
+      "confidence": 0.65,
+      "region": "middle_left",
+      "notes": "First word ambiguous 'Pt' or 'w/'"
+    },
+    {
+      "id": "mid_left_text_2",
+      "text": "Sev deg of",
+      "type": "handwritten",
+      "confidence": 0.60,
+      "region": "middle_left",
+      "notes": "Likely 'Severe degree of'"
+    },
+    {
+      "id": "mid_left_text_3",
+      "text": "Backpain & body",
+      "type": "handwritten",
+      "confidence": 0.75,
+      "region": "middle_left"
+    },
+    {
+      "id": "drug_orders_right",
+      "text": "Admit\nDay Care\nIV Therapy",
+      "type": "handwritten",
+      "confidence": 0.70,
+      "region": "top_right",
+      "notes": "'IV Therapy' is low confidence, could be 'As Therapy'"
+    },
+    {
+      "id": "drug_orders_chemo",
+      "text": "{{CIRCLED}} Chemo",
+      "type": "handwritten",
+      "confidence": 0.85,
+      "region": "middle_right"
+    },
+    {
+      "id": "drug_orders_duration",
+      "text": "All 4 wks\n2 weeks - 3 mths",
+      "type": "handwritten",
+      "confidence": 0.65,
+      "region": "middle_right",
+      "notes": "Very scrawled text to the right of 'Chemo'"
+    },
+    {
+      "id": "investigations_left_1",
+      "text": "9) Bone Marrow\nAspiration / Biopsy /\nConventional\nCytogenetics",
+      "type": "handwritten",
+      "confidence": 0.88,
+      "region": "bottom_left"
+    },
+    {
+      "id": "investigations_left_2",
+      "text": "10) FISH Panel for Myeloma\n/ Compare",
+      "type": "handwritten",
+      "confidence": 0.85,
+      "region": "bottom_left",
+      "notes": "'Panel' inserted with caret"
+    },
+    {
+      "id": "investigations_center_header",
+      "text": "Adv {{UNDERLINE}}",
+      "type": "handwritten",
+      "confidence": 0.90,
+      "region": "bottom_center",
+      "notes": "Abbreviation for Advice"
+    },
+    {
+      "id": "investigations_center_1",
+      "text": "1) GFR DTPA",
+      "type": "handwritten",
+      "confidence": 0.85,
+      "region": "bottom_center"
+    },
+    {
+      "id": "investigations_center_2",
+      "text": "12) Non Contrast Plain\nCT Spine / PET Scan",
+      "type": "handwritten",
+      "confidence": 0.70,
+      "region": "bottom_center",
+      "notes": "Text order is messy. 'Non Contrast Plain' matches renal failure context."
+    },
+    {
+      "id": "investigations_left_3",
+      "text": "7) S Free Light Chain\nEstimation Kappa/lambda\nRatio",
+      "type": "handwritten",
+      "confidence": 0.88,
+      "region": "bottom_left"
+    },
+    {
+      "id": "investigations_left_4",
+      "text": "8) HbsAg / Anti HCV / Hep B Core Antibody",
+      "type": "handwritten",
+      "confidence": 0.80,
+      "region": "bottom_left",
+      "notes": "'Hep B Core' inferred from stroke pattern"
+    },
+    {
+      "id": "investigations_right_1",
+      "text": "CBC + PS for typical Anemia\n+ Immature Cells + ESR",
+      "type": "handwritten",
+      "confidence": 0.82,
+      "region": "bottom_right"
+    },
+    {
+      "id": "investigations_right_2",
+      "text": "2) HbA1C / LDH / Iron / TIBC / B12 / Folate",
+      "type": "handwritten",
+      "confidence": 0.90,
+      "region": "bottom_right",
+      "notes": "Items bracketed together"
+    },
+    {
+      "id": "investigations_right_3",
+      "text": "3) RFT / LFT / Lipid Profile",
+      "type": "handwritten",
+      "confidence": 0.90,
+      "region": "bottom_right"
+    },
+    {
+      "id": "investigations_right_4",
+      "text": "4) T3 T4 TSH, Ca++, PT/INR",
+      "type": "handwritten",
+      "confidence": 0.90,
+      "region": "bottom_right"
+    },
+    {
+      "id": "investigations_right_5",
+      "text": "5) s Protein Electrophoresis for M spike",
+      "type": "handwritten",
+      "confidence": 0.70,
+      "region": "bottom_right",
+      "notes": "'for M spike' is a low confidence read of the scrawl at the end of the line"
+    },
+    {
+      "id": "investigations_right_6",
+      "text": "6) IgG / IgM / IgA",
+      "type": "handwritten",
+      "confidence": 0.90,
+      "region": "bottom_right"
+    }
+  ],
+  "overall_metrics": {
+    "average_confidence": 0.82,
+    "readability_score": 0.60
+  }
+}

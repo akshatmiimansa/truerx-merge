@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+  body { font-family: 'Courier New', monospace; line-height: 1.6; background-color: #f8f9fa; padding: 20px; }
+  .ocr-card { background-color: white; padding: 30px; border: 1px solid #dee2e6; border-radius: 4px; max-width: 700px; box-shadow: 0 2px 4px rgba(0,0,0,0.05); }
+  .row { display: flex; align-items: baseline; margin-bottom: 15px; }
+  .word { margin-right: 12px; font-size: 1.1em; }
+  .high-conf { color: #198754; font-weight: bold; } /* Green >= 85 */
+  .med-conf { color: #ffc107; } /* Yellow 70-84 */
+  .low-conf { color: #dc3545; } /* Red < 70 */
+  .signature-block { margin-top: 40px; text-align: right; padding-right: 50px; }
+  .signature-placeholder { font-style: italic; color: #6c757d; font-family: serif; font-size: 1.2em; }
+  .vertical-divider { font-size: 3em; font-weight: lighter; color: #212529; margin: 0 20px; transform: translateY(10px); display: inline-block;}
+  .add-power { font-size: 1.2em; }
+</style>
+</head>
+<body>
+
+<div class="ocr-card">
+
+  <div class="row">
+    <span class="word high-conf">RT</span>
+    <span class="word high-conf">O.D.</span>
+    <span class="word high-conf" style="margin-left: 20px;">-2.00</span>
+    <span class="word high-conf" style="margin-left: 20px;">-1.00</span>
+    <span class="word high-conf" style="margin-left: 20px;">x</span>
+    <span class="word high-conf">100</span>
+  </div>
+
+  <div class="row">
+    <span class="word high-conf">LT</span>
+    <span class="word high-conf">O.S.</span>
+    <span class="word high-conf" style="margin-left: 20px;">-2.75</span>
+    <span class="word high-conf" style="margin-left: 20px;">-.75</span>
+    <span class="word high-conf" style="margin-left: 20px;">x</span>
+    <span class="word high-conf">90</span>
+  </div>
+  
+  <div class="row" style="margin-top: -60px; justify-content: flex-end; padding-right: 50px; pointer-events: none;">
+     <span class="word high-conf vertical-divider">/</span>
+     <span class="word high-conf add-power" style="align-self: center;">+2.25</span>
+  </div>
+
+  <div class="signature-block">
+    <span class="signature-placeholder high-conf">{{SIGNATURE}}</span>
+  </div>
+
+</div>
+
+</body>
+</html>

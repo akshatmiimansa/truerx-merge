@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+  body { font-family: 'Courier New', monospace; line-height: 1.4; background-color: #f4f4f4; padding: 20px; }
+  .ocr-card { background-color: #e6e6fa; /* Matching the purple tint of the image */ padding: 25px; border: 1px solid #999; max-width: 600px; box-shadow: 2px 2px 8px rgba(0,0,0,0.1); }
+  .line { margin-bottom: 12px; display: flex; flex-wrap: wrap; }
+  .word { margin-right: 8px; white-space: nowrap; }
+  .high-conf { color: #006400; font-weight: bold; } /* Green >= 85 */
+  .med-conf { color: #b8860b; } /* Yellow 70-84 */
+  .low-conf { color: #b22222; } /* Red < 70 */
+  .header { text-align: center; margin-bottom: 20px; border-bottom: 1px solid #ccc; padding-bottom: 10px; }
+  .field-label { font-size: 0.8em; color: #555; margin-right: 5px; }
+  .signature-box { border-bottom: 1px solid #000; min-width: 100px; display: inline-block; }
+</style>
+</head>
+<body>
+
+<div class="ocr-card">
+
+  <div class="header">
+    <div class="line" style="justify-content: center;">
+      <span class="word high-conf">MIDTOWN</span>
+      <span class="word high-conf">PARK</span>
+      <span class="word high-conf">PHARMACY</span>
+    </div>
+    <div class="line" style="justify-content: space-between; font-size: 0.8em;">
+      <div>
+        <span class="word high-conf">PHONE</span>
+        <span class="word high-conf">DA5-6907</span>
+        <span class="word high-conf">or</span>
+        <span class="word high-conf">DA5-6908</span>
+      </div>
+      <div>
+        <span class="word high-conf">FAIRVIEW,</span>
+        <span class="word high-conf">TEXAS</span>
+      </div>
+    </div>
+    <div class="line" style="justify-content: center; font-size: 0.8em;">
+        <span class="word high-conf">404</span>
+        <span class="word high-conf">MAIN</span>
+        <span class="word high-conf">STREET</span>
+    </div>
+  </div>
+
+  <div class="line">
+    <span class="field-label">For</span>
+    <span class="word high-conf">Mrs.</span>
+    <span class="word high-conf">J.</span>
+    <span class="word high-conf">Paris</span>
+  </div>
+  <div class="line">
+    <span class="field-label">Address</span>
+    <span class="word high-conf">128</span>
+    <span class="word med-conf">Creek</span>
+  </div>
+
+  <hr style="border: 0; border-top: 1px solid #ccc; margin: 15px 0;">
+
+  <div class="line">
+    <span class="word high-conf" style="font-size: 1.5em; font-family: serif;">Rx</span>
+    <span class="word med-conf">Stilbestrol</span>
+    <span class="word high-conf">25</span>
+    <span class="word high-conf">mg</span>
+  </div>
+  <div class="line" style="margin-left: 40px;">
+    <span class="word low-conf">(milestral)</span>
+  </div>
+
+  <div class="line">
+    <span class="word high-conf">Sig.</span>
+    <span class="word high-conf">1</span>
+    <span class="word low-conf">q4h</span>
+    <span class="word med-conf">for</span>
+    <span class="word high-conf">8</span>
+    <span class="word med-conf">days</span>
+  </div>
+  <div class="line" style="margin-left: 40px;">
+    <span class="word high-conf">then</span>
+    <span class="word high-conf">1</span>
+    <span class="word high-conf">/</span>
+    <span class="word low-conf">qid</span>
+  </div>
+
+  <hr style="border: 0; border-top: 1px solid #ccc; margin: 15px 0;">
+
+  <div class="line">
+    <span class="field-label">Reg. No</span>
+    <span class="word low-conf signature-box">{{SIGNATURE}}</span>
+    <span class="word high-conf">#</span>
+    <span class="word high-conf">5926</span>
+    <span class="word high-conf">MD</span>
+  </div>
+  <div class="line">
+    <span class="field-label">Date</span>
+    <span class="word high-conf">11/7/51</span>
+  </div>
+
+</div>
+
+</body>
+</html>

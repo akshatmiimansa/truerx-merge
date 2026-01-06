@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+  body { font-family: monospace; white-space: pre-wrap; background: #f5f5f5; padding: 20px; }
+  .doc-container { background: white; padding: 40px; border: 1px solid #ccc; max-width: 800px; margin: auto; box-shadow: 0 4px 8px rgba(0,0,0,0.1); }
+  .field-label { font-weight: bold; color: #333; font-size: 0.9em; margin-top: 15px; display: block; }
+  .handwriting { font-family: 'Courier New', Courier, monospace; font-size: 1.1em; letter-spacing: 0.5px; }
+  .high-conf { color: green; }
+  .med-conf { color: #DAA520; } /* GoldenRod for visibility */
+  .low-conf { color: red; }
+  .mark { border: 1px solid #999; padding: 0 4px; font-size: 0.8em; color: #555; background: #eee; border-radius: 3px; }
+  hr { border: 0; border-top: 1px solid #ddd; margin: 20px 0; }
+</style>
+</head>
+<body>
+
+<div class="doc-container">
+
+  <span class="field-label">History and complaints</span>
+  <div class="handwriting">
+    <span class="high-conf">H/o of # 2nd MT (R) foot</span><br>
+    <span class="high-conf">DOI : 14/04/17</span>
+  </div>
+
+  <hr>
+
+  <span class="field-label">Examination:</span>
+  <div class="handwriting">
+    <span class="med-conf">Keep in cast</span>
+  </div>
+
+  <br>
+
+  <span class="field-label">Provisional/Final Diagnosis:</span>
+  <div class="handwriting">
+    <span class="med-conf">Check Xray done</span>
+  </div>
+
+  <hr>
+
+  <div style="display: flex; justify-content: space-between;">
+    <div style="width: 45%;">
+      <span class="field-label">Advice (Diet / Lifestyle / Rehab)</span>
+      </div>
+    <div style="width: 50%;">
+      <span class="field-label">Drug orders:</span>
+      <div class="handwriting">
+        <span class="high-conf">Adv <span class="mark">{{UNDERLINE}}</span></span><br>
+        <span class="high-conf">Continue with</span> <span class="low-conf">splint</span><br>
+        <span class="high-conf">Review SOS @ 30/05/17</span><br>
+        <span class="low-conf">Gait training</span>
+      </div>
+    </div>
+  </div>
+
+  <hr>
+
+  <span class="field-label">Investigations:</span>
+  <div class="handwriting">
+    <span class="med-conf">Xray LS Spine (AP/Lat)</span>
+    <br><br>
+    <div style="text-align: right;">
+      <span class="mark">{{SIGNATURE}}</span>
+    </div>
+  </div>
+
+</div>
+
+</body>
+</html>

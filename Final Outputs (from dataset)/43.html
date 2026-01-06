@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+  body { font-family: 'Courier New', monospace; line-height: 1.3; padding: 20px; background-color: #f0f0f0; }
+  .paper { background-color: #fdfbf7; padding: 40px; border: 1px solid #d3d3d3; max-width: 700px; margin: auto; box-shadow: 5px 5px 15px rgba(0,0,0,0.1); position: relative; }
+  .sidebar-box { border: 2px double black; padding: 10px; width: 180px; float: left; margin-right: 20px; font-size: 0.8em; text-align: center; }
+  .header-content { margin-left: 220px; text-align: center; }
+  .small-text { font-size: 0.7em; }
+  .bold { font-weight: bold; }
+  .handwritten { font-family: 'Brush Script MT', cursive; font-size: 1.3em; } /* Fallback for visual styling */
+  .clear { clear: both; }
+  .row { margin-bottom: 10px; }
+  .confidence-high { color: #008000; } /* >= 0.85 */
+  .confidence-med { color: #d4a017; } /* 0.70 - 0.84 */
+  .confidence-low { color: #ff0000; } /* < 0.70 */
+  .decoration { border-top: 1px solid black; border-bottom: 1px solid black; padding: 5px 0; margin: 10px 0; }
+  .indent { padding-left: 40px; }
+</style>
+</head>
+<body>
+
+<div class="paper">
+
+  <div class="sidebar-box">
+    <div class="confidence-high">
+      Family and<br>
+      Dispensing<br>
+      Chemists,<br>
+      Photographers<br>
+      and . .<br>
+      Ærated Water<br>
+      Manufacturers.<br>
+      <br>
+      <span style="font-size: 0.7em;">
+      5% INTEREST CHARGED<br>
+      ON OVERDUE ACCOUNTS
+      </span>
+    </div>
+  </div>
+
+  <div class="header-content">
+    <div class="row small-text confidence-high">
+      Address for Telegrams-<br>
+      "CARLTON, HORNCASTLE."
+    </div>
+    <div class="row small-text confidence-high" style="text-align: right;">
+      Warehouses-<br>
+      ST. LAWRENCE'S SQUARE.
+    </div>
+    
+    <div class="row small-text confidence-high">
+      DISPENSING ESTABLISHMENTS
+    </div>
+    
+    <div class="row confidence-high">
+      8, High St., HORNCASTLE, <span class="confidence-med handwritten">25. 1 1918</span><br>
+      AND CONINGSBY
+    </div>
+
+    <div class="decoration confidence-high">
+      <span class="small-text">FROM</span><br>
+      <span style="font-size: 1.5em; font-weight: bold;">CARLTON & SONS.</span>
+    </div>
+
+    <div class="row small-text confidence-high">
+      Agents to the Royal and Commercial Union<br>
+      Insurance Companies, &c.<br>
+      Insurances effected on Lives and against Fire,<br>
+      Hailstorm and Accidents.
+    </div>
+  </div>
+
+  <div class="clear"></div>
+  <hr style="border: 0; border-bottom: 1px solid #ccc; margin: 20px 0;">
+
+  <div class="row" style="text-align: center;">
+    <span class="confidence-high">To</span><br>
+    <span class="confidence-high handwritten" style="text-decoration: underline;">a Copy.</span>
+  </div>
+
+  <div class="row indent">
+    <span class="confidence-high handwritten">Mr. R. W. Little</span>
+  </div>
+
+  <div class="row indent">
+    <span class="confidence-high handwritten" style="font-size: 1.5em;">Rx</span>
+  </div>
+
+  <div class="row indent handwritten">
+    <span class="confidence-med">Liq. Strych m 120</span><br>
+    <span class="confidence-med">Ac. Nit. Hyd. Dil m 120</span><br>
+    <span class="confidence-high">Glycerin m 120</span><br>
+    <span class="confidence-med">Aq. Chlorof ad ℥vi</span>
+  </div>
+
+  <div class="row indent handwritten" style="margin-top: 20px;">
+    <span class="confidence-med">Ft Mist - Sign :</span><br>
+    <span class="confidence-med">℥ss t.d.s ex aq. a.c</span>
+  </div>
+
+  <div class="row handwritten" style="text-align: right; margin-top: 30px;">
+    <span class="confidence-med">J. F. L.</span>
+  </div>
+
+</div>
+
+</body>
+</html>

@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<style>
+  body { font-family: 'Courier New', monospace; line-height: 1.4; background: #f4f4f4; padding: 20px; }
+  .doc-container { background: white; padding: 40px; border: 1px solid #ccc; max-width: 800px; margin: auto; box-shadow: 0 0 10px rgba(0,0,0,0.1); }
+  .header { text-align: center; margin-bottom: 20px; border-bottom: 1px solid #eee; padding-bottom: 10px; }
+  .row { display: flex; justify-content: space-between; align-items: flex-end; margin-bottom: 15px; }
+  .med-row { display: flex; flex-wrap: wrap; margin-bottom: 20px; align-items: baseline; }
+  .med-name { flex: 2; min-width: 200px; }
+  .med-dosage { flex: 1; text-align: center; min-width: 100px; }
+  .med-duration { flex: 1; text-align: right; }
+  
+  /* Confidence Classes */
+  .conf-high { color: #008000; font-weight: bold; } /* >= 85 */
+  .conf-med { color: #b58900; } /* 70 - 84 */
+  .conf-low { color: #dc322f; text-decoration: underline wavy #dc322f; } /* < 70 */
+  
+  .meta { font-size: 0.8em; color: #666; }
+  .handwritten { font-family: 'Segoe Print', 'Ink Free', cursive; }
+  .underline { border-bottom: 1px solid #000; }
+  .symbol { font-style: normal; }
+</style>
+</head>
+<body>
+
+<div class="doc-container">
+  <div class="header">
+    <div class="conf-high">P. D. HINDUJA HOSPITAL</div>
+    <div class="conf-high">& MEDICAL RESEARCH CENTRE</div>
+    <div class="conf-high meta">Veer Savarkar Marg, Mahim, Mumbai - 400 016. • www.hindujahospital.com</div>
+  </div>
+
+  <div class="row handwritten">
+    <div>
+      <span class="conf-high underline">Name . Rahul</span>
+    </div>
+    <div>
+      <span class="conf-high">29/M</span>
+    </div>
+  </div>
+
+  <div class="handwritten">
+    <div class="row">
+      <span class="conf-high symbol">Rx</span>
+    </div>
+
+    <div class="med-row">
+      <div class="med-name conf-high">- T. Azee 500mg</div>
+      <div class="med-dosage conf-med">| - o - o</div> <div class="med-duration conf-high">x 7 days</div>
+    </div>
+
+    <div class="med-row">
+      <div class="med-name conf-high">- Syp TusQ 1 tsp</div>
+      <div class="med-dosage conf-med">| - | - |</div> <div class="med-duration"></div> </div>
+
+    <div class="med-row">
+      <div class="med-name conf-high">- T. Pan 40 mg <br><span class="conf-low">{{MARK_UNCLEAR}}</span></div>
+      <div class="med-dosage conf-med">| - o - o</div>
+      <div class="med-duration conf-high">x 7 days</div>
+    </div>
+
+    <div class="med-row">
+      <div class="med-name conf-high">- T. Dolo 650 sos for fever / pain</div>
+    </div>
+
+    <div style="margin-top: 20px; border-bottom: 1px solid black; padding-bottom: 5px;">
+      <span class="conf-med">f/w in med OPD</span> 
+      <span class="conf-low">sus</span> 
+      <span class="conf-med">c reports</span>
+    </div>
+    
+    <div style="margin-top: 10px;">
+      <span class="conf-high">. oral fluids</span>
+    </div>
+  </div>
+
+  <div class="row" style="margin-top: 40px;">
+    <div class="conf-high">Care@Home</div>
+    <div class="conf-high handwritten">{{SIGNATURE}}</div>
+  </div>
+  
+  <div class="meta" style="margin-top:20px; border-top: 1px solid #eee; padding-top: 5px;">
+    <i>Legend: <span class="conf-high">High Confidence</span> | <span class="conf-med">Medium Confidence</span> | <span class="conf-low">Uncertain/Ambiguous</span></i>
+  </div>
+
+</div>
+
+</body>
+</html>
